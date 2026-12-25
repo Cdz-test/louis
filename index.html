@@ -1,0 +1,1560 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Louis Scarfone, ingénieur full stack IA à Bordeaux</title>
+<meta name="description" content="Ingénieur full stack IA spécialisé en agentic engineering, en région bordelaise. Applications d'entreprise, SaaS et formation des équipes au développement avec des agents IA.">
+<meta name="theme-color" content="#C6D8F3">
+<meta property="og:title" content="Louis Scarfone, ingénieur full stack IA">
+<meta property="og:description" content="Applications complètes, de la première réunion avec les utilisateurs jusqu'à la mise en production, développées avec des agents IA.">
+<meta property="og:image" content="https://d1olmvoet3matb.cloudfront.net/BFpf8KJm5T/images/71159df5e003cf24.jpeg">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%234B0A1F' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23C6D8F3' d='M5 5h10v10H5zM5 17h10v10H5z'/%3E%3Cpath fill='%23FF4D2E' d='M17 17h10v10H17z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Special+Gothic+Condensed+One&family=Special+Gothic+Expanded+One&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Special+Gothic:wght@400..700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/css/all.min.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ciel: '#C6D8F3',
+        brume: '#EEF3FC',
+        azur: '#8FB2EA',
+        bordeaux: '#4B0A1F',
+        lie: '#7A1232',
+        nuit: '#1D040C',
+        vermillon: '#FF4D2E'
+      },
+      fontFamily: {
+        sans: ['"Special Gothic"', 'Arial', 'sans-serif'],
+        wide: ['"Special Gothic Expanded One"', '"Arial Black"', 'sans-serif'],
+        tall: ['"Special Gothic Condensed One"', '"Arial Narrow"', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" defer></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Louis Scarfone","jobTitle":"Ingénieur full stack IA","email":"mailto:Louis.scarfonepro@gmail.com","image":"https://d1olmvoet3matb.cloudfront.net/BFpf8KJm5T/images/71159df5e003cf24.jpeg","address":{"@type":"PostalAddress","addressRegion":"Nouvelle-Aquitaine","addressCountry":"FR"},"sameAs":["https://github.com/RaptorZ99","https://www.linkedin.com/in/louis-scarfone-a3b636263/","https://codyzai.com/"]}
+</script>
+</head>
+<body class="bg-ciel font-sans text-bordeaux antialiased">
+<style>
+:root{--e:cubic-bezier(.16,1,.3,1)}
+::selection{background:#FF4D2E;color:#1D040C}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.disp{font-family:"Special Gothic Condensed One","Arial Narrow",sans-serif;font-weight:400;line-height:.92;letter-spacing:-.005em;text-wrap:balance}
+@media (min-width:768px){.disp{font-family:"Special Gothic Expanded One","Arial Black",sans-serif;line-height:1;letter-spacing:-.035em}}
+.btn{position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:0 1.5rem;font-weight:600;line-height:1.1;overflow:hidden;white-space:nowrap;transition:color .5s var(--e),transform .5s var(--e)}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--h,#FF4D2E);transform:translateY(101%);transition:transform .6s var(--e)}
+.btn:hover::before,.btn:focus-visible::before{transform:none}
+.btn:hover,.btn:focus-visible{color:var(--hc,#1D040C)}
+.btn:active{transform:scale(.96)}
+.lnk{position:relative;display:inline-block;font-weight:600}
+.lnk::after{content:"";position:absolute;left:0;right:0;bottom:-.12em;height:2px;background:currentColor;transform-origin:left;transition:transform .6s var(--e)}
+.lnk:hover::after{transform:scaleX(0);transform-origin:right}
+</style>
+
+<header class="pointer-events-none fixed inset-x-0 top-0 z-50">
+  <style>
+  .nl{position:relative;isolation:isolate;display:flex;align-items:center;padding:0 1.15rem;overflow:hidden;transition:color .4s var(--e)}
+  .nl::before{content:"";position:absolute;inset:0;z-index:-1;background:#C6D8F3;transform:translateY(101%);transition:transform .5s var(--e)}
+  .nl:hover,.nl:focus-visible{color:#1D040C}
+  .nl:hover::before,.nl:focus-visible::before{transform:none}
+  .nav-in{animation:navIn 1s var(--e) .2s both}
+  @keyframes navIn{from{transform:translateY(-140%)}to{transform:none}}
+  .menu{width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;border:0}
+  .menu[open]{display:flex}
+  .menu::backdrop{background:#1D040C}
+  @media (prefers-reduced-motion:no-preference){
+    .menu[open]{animation:menuIn .7s var(--e) both}
+    .menu[open] li{animation:menuLi .8s var(--e) both;animation-delay:calc(.12s + var(--i)*.05s)}
+  }
+  @keyframes menuIn{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+  @keyframes menuLi{from{opacity:0;transform:translateY(2.5rem)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.nav-in{animation:none}}
+  </style>
+  <nav class="nav-in flex items-start justify-between p-4 md:p-[1.4vw]" aria-label="Navigation principale">
+    <a href="#accueil" aria-label="Louis Scarfone, retour en haut de page" class="pointer-events-auto grid h-12 w-12 place-items-center bg-vermillon font-wide text-lg tracking-tight text-nuit transition-transform duration-500 hover:-rotate-90">LS</a>
+    <div class="pointer-events-auto hidden h-12 items-stretch bg-nuit font-medium text-brume lg:flex">
+      <a class="nl" href="#methode">Méthode</a>
+      <a class="nl" href="#realisations">Réalisations</a>
+      <a class="nl" href="#competences">Compétences</a>
+      <a class="nl" href="#experience">Expérience</a>
+      <a class="nl" href="#parcours">Parcours</a>
+      <a class="nl bg-vermillon font-semibold text-nuit" href="#contact">Contact</a>
+    </div>
+    <button type="button" class="menu-open pointer-events-auto h-12 bg-nuit px-5 font-semibold text-brume lg:hidden" aria-haspopup="dialog">Menu</button>
+  </nav>
+  <dialog class="menu pointer-events-auto flex-col justify-between bg-bordeaux p-4 text-ciel" aria-label="Menu">
+    <div class="flex justify-end"><button type="button" class="menu-close h-12 bg-vermillon px-5 font-semibold text-nuit">Fermer</button></div>
+    <ul class="font-tall text-[clamp(3rem,9.6svh,5.4rem)] leading-[.98]">
+      <li style="--i:0"><a class="block" href="#methode">Méthode</a></li>
+      <li style="--i:1"><a class="block" href="#realisations">Réalisations</a></li>
+      <li style="--i:2"><a class="block" href="#competences">Compétences</a></li>
+      <li style="--i:3"><a class="block" href="#experience">Expérience</a></li>
+      <li style="--i:4"><a class="block" href="#parcours">Parcours</a></li>
+      <li style="--i:5"><a class="block text-vermillon" href="#contact">Contact</a></li>
+    </ul>
+    <div class="flex flex-wrap gap-x-6 gap-y-3 pb-2 text-lg">
+      <a class="lnk" href="https://github.com/RaptorZ99" target="_blank" rel="noopener">GitHub</a>
+      <a class="lnk" href="https://www.linkedin.com/in/louis-scarfone-a3b636263/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="lnk" href="https://codyzai.com/" target="_blank" rel="noopener">Codyz AI</a>
+    </div>
+  </dialog>
+  <script>
+  (() => {
+    const h = document.currentScript.parentElement, d = h.querySelector('.menu');
+    h.querySelector('.menu-open').addEventListener('click', () => d.showModal());
+    h.querySelector('.menu-close').addEventListener('click', () => d.close());
+    d.querySelectorAll('a').forEach(a => a.addEventListener('click', () => d.close()));
+  })();
+  </script>
+</header>
+
+<main class="overflow-x-clip">
+
+<section id="accueil" class="hero relative bg-ciel text-bordeaux">
+  <style>
+  .hero-stage{position:relative;height:100svh;min-height:620px;overflow:clip;background:radial-gradient(85% 80% at 74% 34%,#EAF1FD 0%,#C6D8F3 58%,#B1C8EC 100%)}
+  .hero-grid{height:100%;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto auto auto;grid-template-areas:"pic" "l1" "l2" "txt";padding:0 1.25rem 1.25rem}
+  .hero-name{display:contents}
+  .hero-l1,.hero-l2{display:block;overflow:hidden;padding:.09em 0;margin:-.09em 0;font-family:"Special Gothic Condensed One","Arial Narrow",sans-serif;font-weight:400;font-size:var(--fs,25vw);line-height:.84;letter-spacing:-.01em;text-transform:uppercase;white-space:nowrap}
+  .hero-l1{grid-area:l1;margin-top:.02em}
+  .hero-l2{grid-area:l2}
+  .hero-l1>span,.hero-l2>span{display:inline-block}
+  .hero-pic{grid-area:pic;position:relative;isolation:isolate;margin:0 -1.25rem -.3rem;background:#DCE7FA;overflow:clip}
+  .hero-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:grayscale(1) contrast(1.08);mix-blend-mode:multiply}
+  .hero-pic::after{content:"";position:absolute;inset:0;background:#4B0A1F;mix-blend-mode:lighten}
+  .hero-txt{grid-area:txt;display:flex;flex-direction:column;gap:1rem;padding-top:.9rem}
+  .hero-cv{position:absolute;inset:0;width:100%;height:100%;z-index:5;pointer-events:none}
+  @media (min-width:768px){
+    .hero-grid{grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;grid-template-areas:"l1 pic" "txt pic" "l2 l2";column-gap:2.4vw;padding:5.6rem 2vw 1.1vw}
+    .hero-l1,.hero-l2{font-family:"Special Gothic Expanded One","Arial Black",sans-serif;font-size:var(--fs,13.2vw);line-height:.82;letter-spacing:-.03em}
+    .hero-pic{margin:-5.6rem -2vw -1.3vw 0}
+    .hero-txt{width:0;min-width:100%;min-height:0;gap:1.2vw;padding:1.4vw 0 2.2vw}
+    .hero-txt>div:first-child{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;container-type:size}
+    .hero-txt>div:first-child>p:first-child{font-family:"Special Gothic Condensed One","Arial Narrow",sans-serif;font-weight:400;font-size:clamp(1.8rem,min(12.4cqw,23cqh),9rem);line-height:.94;letter-spacing:-.005em;text-wrap:balance}
+    .hero-txt>div:first-child>p:last-child{position:relative;max-width:40rem;margin-top:min(1.6vw,6cqh);padding-left:1.4rem;font-size:clamp(.95rem,min(1.45vw,7.5cqh),1.6rem)}
+    .hero-txt>div:first-child>p:last-child::before{content:"";position:absolute;left:0;top:.3em;bottom:.3em;width:.45rem;background:#FF4D2E}
+    .hero-txt>div:last-child>.btn{flex:1 1 0;min-height:clamp(3.25rem,4.6vw,5rem);font-size:clamp(1rem,1.25vw,1.4rem)}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .hero-l1>span{animation:heroLine 1.3s var(--e) .1s both}
+    .hero-l2>span{animation:heroLine 1.3s var(--e) .22s both}
+    .hero-txt>*{animation:heroTxt 1.2s var(--e) both}
+    .hero-txt>:nth-child(1){animation-delay:.55s}
+    .hero-txt>:nth-child(2){animation-delay:.7s}
+    @supports (animation-timeline:view()){
+      @media (min-height:600px){
+        .hero{height:215svh;view-timeline-name:--hero}
+        .hero-stage{position:sticky;top:0}
+        .hero-l1{animation:heroL linear both;animation-timeline:--hero;animation-range:contain 0% contain 90%}
+        .hero-l2{animation:heroR linear both;animation-timeline:--hero;animation-range:contain 0% contain 90%}
+      }
+    }
+  }
+  @keyframes heroLine{from{transform:translateY(112%) skewY(4deg)}to{transform:none}}
+  @keyframes heroTxt{from{opacity:0;transform:translateY(2rem)}to{opacity:1;transform:none}}
+  @keyframes heroL{to{transform:translateX(-14vw)}}
+  @keyframes heroR{to{transform:translateX(10vw)}}
+  </style>
+  <div class="hero-stage">
+    <div class="hero-grid">
+      <h1 class="hero-name"><span class="hero-l1"><span>Louis</span></span> <span class="hero-l2"><span>Scarfone</span></span></h1>
+      <div class="hero-txt">
+        <div>
+          <p class="text-[clamp(1.45rem,2.7vw,3.4rem)] font-semibold leading-[1.06] tracking-[-.02em]">Ingénieur full stack IA, spécialisé en agentic engineering</p>
+          <p class="mt-3 max-w-[36rem] text-base leading-snug md:mt-[1.2vw] md:text-[clamp(1rem,1.3vw,1.5rem)]">En alternance chez Ceva Santé Animale, fondateur de Codyz&nbsp;AI et de Codyz&nbsp;Agency. Région bordelaise.</p>
+        </div>
+        <div class="flex gap-2.5 md:gap-3">
+          <a href="#contact" class="btn flex-1 bg-bordeaux text-brume md:flex-none">Me contacter</a>
+          <a href="#realisations" class="btn flex-1 bg-white text-bordeaux md:flex-none" style="--h:#4B0A1F;--hc:#EEF3FC">Voir les réalisations</a>
+        </div>
+      </div>
+      <figure class="hero-pic"><img src="https://d1olmvoet3matb.cloudfront.net/BFpf8KJm5T/images/71159df5e003cf24.jpeg" alt="Portrait de Louis Scarfone" fetchpriority="high"></figure>
+    </div>
+    <canvas class="hero-cv" aria-hidden="true"></canvas>
+  </div>
+  <script>
+  (() => {
+    const hero = document.currentScript.parentElement, stage = hero.querySelector('.hero-stage'), cv = hero.querySelector('.hero-cv'),
+      fig = hero.querySelector('.hero-pic'), img = fig.querySelector('img'), l2 = hero.querySelector('.hero-l2'), word = l2.firstElementChild;
+    let fs = 0;
+    const fit = () => {
+      const r = word.offsetWidth / parseFloat(getComputedStyle(word).fontSize);
+      if (!(r > 1)) return;
+      const v = Math.min(l2.clientWidth / r, innerHeight * .36);
+      if (Math.abs(v - fs) > .8) { fs = v; stage.style.setProperty('--fs', v.toFixed(1) + 'px'); }
+    };
+    const fonts = Promise.all(['10px "Special Gothic Expanded One"', '10px "Special Gothic Condensed One"', '600 13px "Special Gothic"'].map(f => document.fonts.load(f))).catch(() => {});
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      fit(); fonts.then(fit); addEventListener('resize', fit); return;
+    }
+    const ctx = cv.getContext('2d'), off = document.createElement('canvas');
+    const B = '#4B0A1F', V = '#FF4D2E', L = '#FFFFFF', PI = Math.PI;
+    const clamp = v => v < 0 ? 0 : v > 1 ? 1 : v, mix = (a, b, t) => a + (b - a) * t, ease = v => v < .5 ? 4 * v * v * v : 1 - Math.pow(-2 * v + 2, 3) / 2;
+    const agents = ['Interface', 'API', 'Données', 'Infrastructure', 'Tests', 'Déploiement'].map((n, k) => ({ n, k, x: 0, y: 0, q: [] }));
+    const spots = [[0, .17], [1, .3], [0, .56], [1, .7], [.06, .86], [.58, .92]];
+    let W = 0, H = 0, dpr = 1, px, py, pw, ph, tw, th, cols, rows, gc, gr, tiles = [], ready = false, glow = 0, seed = 1, key = '', live = false, start = 0, last = 0, now = 0, p = 0;
+    const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+
+    const paint = () => {
+      if (!img.complete || !img.naturalWidth || !pw) return;
+      off.width = Math.round(pw * dpr); off.height = Math.round(ph * dpr);
+      const g = off.getContext('2d'), s = Math.max(off.width / img.naturalWidth, off.height / img.naturalHeight), w = img.naturalWidth * s, h = img.naturalHeight * s;
+      g.drawImage(img, (off.width - w) * .5, (off.height - h) * .2, w, h);
+      const wash = (op, c) => { g.globalCompositeOperation = op; g.fillStyle = c; g.fillRect(0, 0, off.width, off.height); };
+      wash('saturation', '#808080');
+      g.globalCompositeOperation = 'soft-light'; g.globalAlpha = .55; g.drawImage(off, 0, 0); g.globalAlpha = 1;
+      wash('multiply', '#DFE9FB');
+      wash('lighten', B);
+      ready = true;
+    };
+    const build = () => {
+      dpr = Math.min(devicePixelRatio || 1, 2);
+      cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+      const goal = Math.sqrt(pw * ph / (W < 768 ? 160 : 260));
+      cols = Math.max(4, Math.round(pw / goal)); tw = pw / cols;
+      rows = Math.max(4, Math.round(ph / tw)); th = ph / rows;
+      const n = cols * rows;
+      gc = Math.max(1, Math.round(Math.sqrt(n * W / H))); gr = Math.max(1, Math.floor(n / gc));
+      seed = 48271; tiles = []; agents.forEach(a => a.q = []);
+      for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
+        const cell = (r * cols + c) % (gc * gr), z = Math.min(2, Math.max(0, Math.floor((c + Math.sin(r * 1.7) * .9) / cols * 3)));
+        const t = { c, r, hx: px + c * tw, hy: py + r * th, sx: rnd() * W, sy: rnd() * H, ss: .25 + rnd() * .5, sr: (rnd() - .5) * 3, tone: rnd(), d: rnd() * .35 + .65 * (1 - r / rows), fx: (cell % gc) * W / gc, fy: Math.floor(cell / gc) * H / gr, ox: 0, oy: 0, or: 0, vx: 0, vy: 0, vr: 0, free: 0, t0: 0, a: 0, q: 0 };
+        agents[(r < rows / 2 ? 0 : 3) + z].q.push(t); tiles.push(t);
+      }
+      agents.forEach(a => {
+        a.q.sort((m, n) => m.r - n.r || (m.r % 2 ? n.c - m.c : m.c - n.c));
+        const step = 1.8 / (a.q.length || 1);
+        a.q.forEach((t, j) => t.t0 = .3 + a.k * .07 + j * step);
+        if (!a.x) { a.x = W * .5; a.y = H * .5; }
+      });
+      paint();
+    };
+    const check = () => {
+      fit();
+      const v = [stage.clientWidth, stage.clientHeight, fig.offsetLeft, fig.offsetTop, fig.offsetWidth, fig.offsetHeight], k = v.join();
+      if (k === key || !v[4] || !v[5]) return;
+      key = k; [W, H, px, py, pw, ph] = v; build();
+    };
+
+    const frame = ms => {
+      if (!live) return;
+      requestAnimationFrame(frame);
+      if (!start) start = ms;
+      const dt = Math.min(.033, (ms - last) / 1000 || .016); last = ms; now = (ms - start) / 1000;
+      const b = hero.getBoundingClientRect(), run = b.height - H;
+      p = run > H * .3 ? clamp(-b.top / run) : 0;
+      if (ready) glow = Math.min(1, glow + dt * 2.4);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+      const cw = W / gc, ch = H / gr, moving = [];
+      for (const t of tiles) {
+        if (t.free) {
+          if (now < t.free) { const k = Math.exp(-dt * 3.2); t.ox += t.vx * dt; t.oy += t.vy * dt; t.or += t.vr * dt; t.vx *= k; t.vy *= k; t.vr *= k; }
+          else { const k = Math.exp(-dt * 8); t.ox *= k; t.oy *= k; t.or *= k; t.vx = t.vy = t.vr = 0; if (Math.abs(t.ox) + Math.abs(t.oy) < .4) t.ox = t.oy = t.or = t.free = 0; }
+        }
+        t.a = clamp((now - t.t0) / .85); t.q = ease(clamp((p - .05) / .85 * 1.5 - t.d * .5));
+        if (t.a < 1 || t.free || t.q > 0) { moving.push(t); continue; }
+        const v = clamp((now - t.t0 - .8) / .4) * glow;
+        if (v < 1) { ctx.fillStyle = t.tone < .13 ? V : t.tone < .24 ? L : B; ctx.fillRect(t.hx, t.hy, tw + .6, th + .6); }
+        if (v > 0) { ctx.globalAlpha = v; ctx.drawImage(off, t.c * tw * dpr, t.r * th * dpr, tw * dpr, th * dpr, t.hx, t.hy, tw + .6, th + .6); ctx.globalAlpha = 1; }
+      }
+      for (const t of moving) {
+        const e = 1 - Math.pow(1 - t.a, 4), q = t.q;
+        let x = mix(t.sx, t.hx + tw / 2, e) + Math.sin(e * PI) * 60 * (t.tone - .5) + t.ox, y = mix(t.sy, t.hy + th / 2, e) + t.oy, r = t.sr * (1 - e) + t.or, s = mix(t.ss, 1, e), w = tw * s, h = th * s;
+        if (q > 0) {
+          const m = Math.sin(q * PI);
+          x = mix(x, t.fx + cw / 2, q) + m * (t.tone - .5) * W * .14; y = mix(y, t.fy + ch / 2, q) - m * H * .07;
+          r += m * (t.tone - .5) * 1.7; w = mix(w, cw + 1.5, q) * (1 - .32 * m); h = mix(h, ch + 1.5, q) * (1 - .32 * m);
+        }
+        const co = Math.cos(r) * dpr, si = Math.sin(r) * dpr;
+        ctx.setTransform(co, si, -si, co, x * dpr, y * dpr);
+        const v = clamp((now - t.t0 - .8) / .4) * glow * (1 - clamp(q * 2.4));
+        if (v < 1) {
+          ctx.fillStyle = B; ctx.fillRect(-w / 2, -h / 2, w, h);
+          if (t.tone < .24) { ctx.globalAlpha = 1 - clamp((q - .5) / .4); ctx.fillStyle = t.tone < .13 ? V : L; ctx.fillRect(-w / 2, -h / 2, w, h); ctx.globalAlpha = 1; }
+        }
+        if (v > 0) { ctx.globalAlpha = v; ctx.drawImage(off, t.c * tw * dpr, t.r * th * dpr, tw * dpr, th * dpr, -w / 2, -h / 2, w + .4, h + .4); ctx.globalAlpha = 1; }
+      }
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const show = 1 - clamp(p * 6);
+      if (show > 0) {
+        const small = W < 768, lh = small ? 22 : 27;
+        ctx.font = '600 ' + (small ? 12 : 14) + 'px "Special Gothic", Arial, sans-serif'; ctx.textBaseline = 'middle';
+        for (const a of agents) {
+          const w = ctx.measureText(a.n).width + (small ? 14 : 18);
+          let gx, gy, busy = true, t = a.q.find(t => now < t.t0 + .5);
+          if (t) { gx = t.hx + tw / 2; gy = t.hy + th / 2; }
+          else if (t = a.q.find(t => t.free && now >= t.free)) { gx = t.hx + tw / 2 + t.ox; gy = t.hy + th / 2 + t.oy; }
+          else { busy = false; gx = px - 10 + (pw - w + 20) * spots[a.k][0] + Math.sin(now * .7 + a.k * 2) * 6; gy = py + ph * spots[a.k][1] + Math.cos(now * .6 + a.k) * 7; }
+          const k = 1 - Math.exp(-dt * (busy ? 12 : 3.4)); a.x += (gx - a.x) * k; a.y += (gy - a.y) * k;
+          const x = Math.min(W - w - 10, Math.max(18, a.x)), y = Math.min(H - lh - 8, Math.max(12, a.y));
+          ctx.globalAlpha = show * clamp(now * 2);
+          ctx.fillStyle = V; ctx.fillRect(x - 9, y - 9, 9, 9); ctx.fillRect(x, y, w, lh);
+          ctx.fillStyle = '#1D040C'; ctx.fillText(a.n, x + (small ? 7 : 9), y + lh / 2 + 1);
+        }
+        ctx.globalAlpha = 1;
+      }
+    };
+    const hit = (x, y, R, fn) => {
+      if (now < 2.9 || p > .04) return;
+      for (const t of tiles) {
+        const cx = t.hx + tw / 2 + t.ox - x, cy = t.hy + th / 2 + t.oy - y, d = Math.hypot(cx, cy) || 1;
+        if (d > R) continue;
+        const f = 1 - d / R; fn(t, cx / d, cy / d, f);
+        const s = Math.hypot(t.vx, t.vy); if (s > 620) { t.vx *= 620 / s; t.vy *= 620 / s; }
+        t.vr += (t.tone - .5) * f * 6; t.free = now + .45 + t.tone * .9;
+      }
+    };
+    let lx, ly;
+    const at = e => { const b = stage.getBoundingClientRect(); return [e.clientX - b.left, e.clientY - b.top]; };
+    stage.addEventListener('pointermove', e => {
+      const [x, y] = at(e);
+      if (lx !== undefined) { const dx = x - lx, dy = y - ly, sp = Math.min(50, Math.hypot(dx, dy)); if (sp > 1.5) hit(x, y, Math.max(tw, th) * 1.9, (t, ux, uy, f) => { t.vx += (ux * sp * 7 + dx * 5) * f; t.vy += (uy * sp * 7 + dy * 5) * f; }); }
+      lx = x; ly = y;
+    }, { passive: true });
+    stage.addEventListener('pointerdown', e => { const [x, y] = at(e); hit(x, y, Math.max(tw, th) * 4, (t, ux, uy, f) => { t.vx += ux * 640 * f; t.vy += uy * 640 * f; }); }, { passive: true });
+
+    fig.animate([{ opacity: 0 }, { opacity: 0 }], { duration: 1, fill: 'forwards' });
+    check(); fonts.then(check); addEventListener('load', check);
+    img.complete ? paint() : img.addEventListener('load', paint);
+    const ro = new ResizeObserver(check); ro.observe(stage); ro.observe(fig);
+    new IntersectionObserver(([e]) => { const was = live; live = e.isIntersecting; if (live && !was) requestAnimationFrame(frame); }).observe(stage);
+  })();
+  </script>
+</section>
+
+<section id="presentation" class="relative bg-bordeaux px-5 pb-20 pt-20 text-ciel md:px-[2vw] md:pb-[5vw] md:pt-[7vw]">
+  <style>@media (prefers-reduced-motion: no-preference) { @supports (animation-timeline: view()) { .reveal { animation: reveal both cubic-bezier(0.16, 1, 0.3, 1); animation-timeline: view(); animation-range: entry 0% entry 90%; } } } @keyframes reveal { from { opacity: 0; transform: translateY(3rem) scale(0.98); } to { opacity: 1; transform: none; } }</style>
+  <style>
+  .iso{--a:clamp(12.5rem,56vw,16rem);height:calc(var(--a)*2.1);display:grid;place-items:center}
+  .iso-in{--g:calc(var(--a)*.265);position:relative;width:var(--a);height:var(--a);transform-style:preserve-3d;transform:rotateX(56deg) rotateZ(-45deg)}
+  .lay{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:calc(var(--a)*.04) calc(var(--a)*.055);background:var(--c);color:var(--t);transform:translateZ(calc((2.5 - var(--i))*var(--g)));box-shadow:-1px 1px 0 var(--s),-2px 2px 0 var(--s),-3px 3px 0 var(--s),-4px 4px 0 var(--s),-5px 5px 0 var(--s),-6px 6px 0 var(--s),-7px 7px 0 var(--s),-8px 8px 0 var(--s)}
+  .lay strong{font-size:calc(var(--a)*.082);line-height:1;letter-spacing:-.02em}
+  .lay small{margin-top:.35em;font-size:max(10.5px,calc(var(--a)*.042));line-height:1.1}
+  @media (min-width:768px){.iso{--a:clamp(15rem,25.5vw,31rem);height:calc(var(--a)*1.98)}}
+  @media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+    .lead{view-timeline-name:--lead}
+    .lead span{animation:lit linear both;animation-timeline:--lead}
+    .lead span:nth-child(1){animation-range:cover 12% cover 24%}
+    .lead span:nth-child(2){animation-range:cover 22% cover 40%}
+    .lead span:nth-child(3){animation-range:cover 38% cover 52%}
+    .iso{view-timeline-name:--iso}
+    .iso-in{animation:isoIn linear both;animation-timeline:--iso;animation-range:cover 8% cover 60%}
+    .lay{animation:layIn linear both;animation-timeline:--iso;animation-range:cover 14% cover 52%}
+  }}
+  @keyframes lit{from{opacity:.2}to{opacity:1}}
+  @keyframes isoIn{from{transform:rotateX(66deg) rotateZ(-8deg)}to{transform:rotateX(56deg) rotateZ(-45deg)}}
+  @keyframes layIn{from{transform:translateZ(calc((2.5 - var(--i))*var(--a)*.045))}to{transform:translateZ(calc((2.5 - var(--i))*var(--g)))}}
+  </style>
+  <h2 class="sr-only">Présentation</h2>
+  <p class="lead disp text-[2.75rem] !leading-[1] md:text-[3.5vw] md:!leading-[1.12]"><span>Je suis ingénieur full stack IA.</span> <span>Je conçois des applications complètes, de la première réunion avec les utilisateurs jusqu'à la mise en production,</span> <span>et je les développe avec des agents&nbsp;IA.</span></p>
+
+  <div class="mt-10 grid items-center gap-y-6 md:mt-[3vw] md:grid-cols-12 md:gap-x-[2vw]">
+    <div class="space-y-6 text-lg leading-relaxed md:col-span-5 md:text-[clamp(1.05rem,1.45vw,1.75rem)] md:leading-normal">
+      <p class="reveal">J'interviens sur toute la chaîne, de l'interface à l'API, de la base de données à l'infrastructure cloud, des tests au déploiement. Mes applications sont utilisées en entreprise, connectées à des systèmes existants et pensées pour durer.</p>
+      <p class="reveal">Je travaille avec l'IA générative depuis ses débuts. J'en ai fait une véritable méthode d'ingénierie, que j'applique à mes projets et que je transmets aux équipes à travers des formations, un accompagnement quotidien et des démonstrations régulières auprès de l'IT du groupe dans le monde.</p>
+    </div>
+    <div class="iso md:col-span-7">
+      <div class="iso-in">
+        <div class="lay" style="--i:5;--c:#C6D8F3;--t:#1D040C;--s:#6F93CC"><strong>Déploiement</strong><small>GitHub Actions, trois environnements</small></div>
+        <div class="lay" style="--i:4;--c:#7A1232;--t:#EEF3FC;--s:#2E0512"><strong>Tests</strong><small>Vitest, Playwright</small></div>
+        <div class="lay" style="--i:3;--c:#8FB2EA;--t:#1D040C;--s:#4E74B4"><strong>Infrastructure cloud</strong><small>Azure, Docker, Terraform</small></div>
+        <div class="lay" style="--i:2;--c:#FF4D2E;--t:#1D040C;--s:#A82A14"><strong>Base de données</strong><small>PostgreSQL, MongoDB, BigQuery</small></div>
+        <div class="lay" style="--i:1;--c:#C6D8F3;--t:#1D040C;--s:#6F93CC"><strong>API</strong><small>Node.js, Express, Prisma, Zod</small></div>
+        <div class="lay" style="--i:0;--c:#EEF3FC;--t:#4B0A1F;--s:#8FA9D2">
+          <div class="mb-auto grid grid-cols-6 gap-[4%] pb-[6%]" aria-hidden="true">
+            <i class="col-span-6 h-[calc(var(--a)*.06)] bg-bordeaux"></i>
+            <i class="col-span-4 h-[calc(var(--a)*.3)] bg-ciel"></i>
+            <i class="col-span-2 h-[calc(var(--a)*.3)] bg-vermillon"></i>
+            <i class="col-span-2 h-[calc(var(--a)*.14)] bg-azur"></i>
+            <i class="col-span-2 h-[calc(var(--a)*.14)] bg-ciel"></i>
+            <i class="col-span-2 h-[calc(var(--a)*.14)] bg-lie"></i>
+          </div>
+          <strong>Interface</strong><small>React, TypeScript, Tailwind CSS</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <dl class="mt-12 grid gap-px bg-ciel/25 pt-px sm:grid-cols-2 md:mt-[2vw] lg:grid-cols-4">
+    <div class="reveal bg-bordeaux py-6 pr-6"><dt class="font-tall text-3xl text-white">Ceva Santé Animale</dt><dd class="mt-2 leading-snug">En alternance. Je conçois des applications d'entreprise et forme les équipes au développement avec des agents IA.</dd></div>
+    <div class="reveal bg-bordeaux py-6 pr-6 sm:pl-6"><dt class="font-tall text-3xl text-white"><a class="transition-colors hover:text-vermillon" href="https://codyzai.com/" target="_blank" rel="noopener">Codyz AI</a></dt><dd class="mt-2 leading-snug">Fondateur. Un SaaS de création de sites web par IA.</dd></div>
+    <div class="reveal bg-bordeaux py-6 pr-6 lg:pl-6"><dt class="font-tall text-3xl text-white"><a class="transition-colors hover:text-vermillon" href="https://codyzai.com/agency" target="_blank" rel="noopener">Codyz Agency</a></dt><dd class="mt-2 leading-snug">Fondateur. Une agence de développement sur mesure.</dd></div>
+    <div class="reveal bg-bordeaux py-6 sm:pl-6"><dt class="font-tall text-3xl text-white">EFREI Bordeaux</dt><dd class="mt-2 leading-snug">En Master 2 «&nbsp;Dev Manager Full Stack&nbsp;».</dd></div>
+  </dl>
+</section>
+
+<section id="methode" class="relative bg-ciel text-bordeaux">
+  <style>
+  .dents{display:flex;align-items:flex-start;height:15vh}
+  .dents i{flex:1;height:var(--h);margin-right:-1px;background:#4B0A1F;transform-origin:top}
+  .meth{position:relative}
+  .meth-stage{position:sticky;top:0;z-index:2;height:50svh;background:#C6D8F3}
+  .meth-stage::after{content:"";position:absolute;left:0;right:0;top:100%;height:2.5rem;background:linear-gradient(#C6D8F3,rgba(198,216,243,0));pointer-events:none}
+  .meth-stage canvas{position:absolute;inset:0;width:100%;height:100%}
+  .meth-step{display:flex;flex-direction:column;justify-content:center;min-height:34svh}
+  @media (min-width:1024px){
+    .meth{display:grid}
+    .meth>.meth-stage,.meth>.meth-steps{grid-area:1/1}
+    .meth-stage{align-self:start;height:100svh;z-index:0;background:none}
+    .meth-stage::after{display:none}
+    .meth-steps{position:relative;z-index:1;width:47%}
+    .meth-step{min-height:0;padding:1.3vw 0}
+  }
+  @media (min-width:1024px) and (min-height:560px){
+    .meth.live{height:460svh}
+    .meth.live .meth-steps{position:sticky;top:0;align-self:start;display:flex;flex-direction:column;justify-content:center;height:100svh;padding-top:5rem;padding-bottom:1.5rem}
+    .meth.live .meth-step{display:grid;grid-template-rows:auto 0fr;padding:.75svh 0;cursor:pointer;transition:grid-template-rows .7s var(--e)}
+    .meth.live .meth-step h4{font-size:min(4vw,7.6svh);line-height:1;opacity:.34;transform-origin:left;transition:opacity .5s var(--e),transform .7s var(--e)}
+    .meth.live .meth-step h4 span{transform:scale(.8);transition:transform .7s var(--e)}
+    .meth.live .meth-step p{min-height:0;margin-top:0;overflow:hidden;opacity:0;font-size:clamp(1.05rem,min(1.55vw,2.9svh),2rem);transition:opacity .5s var(--e),margin-top .7s var(--e)}
+    .meth.live .meth-step:hover h4{opacity:.75;transform:translateX(.5vw)}
+    .meth.live .meth-step.on{grid-template-rows:auto 1fr;cursor:default}
+    .meth.live .meth-step.on h4{opacity:1;transform:none}
+    .meth.live .meth-step.on h4 span{transform:none}
+    .meth.live .meth-step.on p{margin-top:1.3svh;margin-bottom:1.3svh;opacity:1}
+  }
+  @media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+    .dents{view-timeline-name:--dents}
+    .dents i{animation:dents linear both;animation-timeline:--dents;animation-range:cover 0% cover 75%}
+  }}
+  @keyframes dents{from{transform:scaleY(var(--k))}to{transform:scaleY(.12)}}
+  </style>
+  <div class="bg-gradient-to-b from-brume to-ciel">
+    <div class="dents" aria-hidden="true">
+      <i style="--h:70%;--k:2.1"></i><i style="--h:38%;--k:1.6"></i><i style="--h:88%;--k:1.9"></i><i style="--h:22%;--k:3.2"></i><i style="--h:54%;--k:2.4"></i><i style="--h:100%;--k:1.5"></i><i style="--h:44%;--k:2.8"></i><i style="--h:76%;--k:1.7"></i><i style="--h:18%;--k:4"></i><i style="--h:62%;--k:2"></i><i style="--h:34%;--k:2.6"></i><i style="--h:92%;--k:1.8"></i>
+    </div>
+    <div class="px-5 pb-10 pt-12 md:px-[2vw] md:pb-[4vw] md:pt-[3vw]">
+      <h2 class="reveal disp text-[21vw] !leading-[.86] md:text-[10vw] md:!leading-[.92]">Agentic<br>engineering</h2>
+      <div class="mt-8 grid gap-6 md:mt-[3.5vw] md:grid-cols-12 md:gap-x-[2.4vw]">
+        <p class="reveal text-[1.45rem] font-semibold leading-tight tracking-[-.015em] md:col-span-5 md:text-[clamp(1.4rem,2vw,2.6rem)]">L'agentic engineering consiste à confier le développement à des agents IA dans un cadre d'ingénierie rigoureux. Je reste responsable de l'architecture, des choix techniques et de la qualité, et les agents exécutent un travail précis, vérifié à chaque étape.</p>
+        <p class="reveal text-lg leading-relaxed md:col-span-4 md:text-[clamp(1rem,1.2vw,1.45rem)]">Je pars d'une spécification complète, qui sert de référence à tout le projet. Un agent superviseur la découpe en étapes, confie chacune à des agents spécialisés, puis contrôle leur travail avant de poursuivre. Des règles de code, des consignes de projet et des contrôles automatiques garantissent un résultat homogène, testé et documenté.</p>
+        <p class="reveal text-lg leading-relaxed md:col-span-3 md:text-[clamp(1rem,1.2vw,1.45rem)]">Cette méthode me permet de livrer en quelques semaines des applications d'entreprise complètes, avec un code que l'on peut maintenir et faire évoluer. J'ai contribué à la faire adopter chez Ceva, où elle est aujourd'hui au cœur de nos développements.</p>
+      </div>
+      <h3 class="reveal mt-14 font-tall text-[2.6rem] leading-none md:mt-[6vw] md:text-[3.6vw]">Ma façon de travailler</h3>
+    </div>
+  </div>
+  <div class="meth">
+    <div class="meth-stage"><canvas aria-hidden="true"></canvas></div>
+    <ol class="meth-steps px-5 pb-8 md:px-[2vw]">
+      <li class="meth-step">
+        <h4 class="disp flex items-center gap-3 text-[3.6rem] md:gap-[1.2vw] md:text-[4.7vw]"><span class="grid h-[.95em] w-[.95em] shrink-0 place-items-center bg-vermillon text-[.6em] tracking-normal text-nuit">1</span>Comprendre</h4>
+        <p class="mt-4 max-w-[32rem] text-xl leading-snug md:mt-[1.4vw] md:text-[clamp(1.15rem,1.65vw,2rem)]">J'échange avec les utilisateurs pour saisir leur quotidien, leurs contraintes et ce qu'ils attendent vraiment.</p>
+      </li>
+      <li class="meth-step">
+        <h4 class="disp flex items-center gap-3 text-[3.6rem] md:gap-[1.2vw] md:text-[4.7vw]"><span class="grid h-[.95em] w-[.95em] shrink-0 place-items-center bg-vermillon text-[.6em] tracking-normal text-nuit">2</span>Cadrer</h4>
+        <p class="mt-4 max-w-[32rem] text-xl leading-snug md:mt-[1.4vw] md:text-[clamp(1.15rem,1.65vw,2rem)]">Je rédige une spécification claire, validée avec le métier, qui sert de référence tout au long du projet.</p>
+      </li>
+      <li class="meth-step">
+        <h4 class="disp flex items-center gap-3 text-[3.6rem] md:gap-[1.2vw] md:text-[4.7vw]"><span class="grid h-[.95em] w-[.95em] shrink-0 place-items-center bg-vermillon text-[.6em] tracking-normal text-nuit">3</span>Concevoir</h4>
+        <p class="mt-4 max-w-[32rem] text-xl leading-snug md:mt-[1.4vw] md:text-[clamp(1.15rem,1.65vw,2rem)]">Je définis l'architecture et je découpe le travail en étapes.</p>
+      </li>
+      <li class="meth-step">
+        <h4 class="disp flex items-center gap-3 text-[3.6rem] md:gap-[1.2vw] md:text-[4.7vw]"><span class="grid h-[.95em] w-[.95em] shrink-0 place-items-center bg-vermillon text-[.6em] tracking-normal text-nuit">4</span>Développer</h4>
+        <p class="mt-4 max-w-[32rem] text-xl leading-snug md:mt-[1.4vw] md:text-[clamp(1.15rem,1.65vw,2rem)]">Un agent principal coordonne des agents spécialisés, dans le respect de nos règles de code.</p>
+      </li>
+      <li class="meth-step">
+        <h4 class="disp flex items-center gap-3 text-[3.6rem] md:gap-[1.2vw] md:text-[4.7vw]"><span class="grid h-[.95em] w-[.95em] shrink-0 place-items-center bg-vermillon text-[.6em] tracking-normal text-nuit">5</span>Vérifier</h4>
+        <p class="mt-4 max-w-[32rem] text-xl leading-snug md:mt-[1.4vw] md:text-[clamp(1.15rem,1.65vw,2rem)]">Les tests, la relecture et l'essai de l'application en conditions réelles valident chaque étape.</p>
+      </li>
+      <li class="meth-step">
+        <h4 class="disp flex items-center gap-3 text-[3.6rem] md:gap-[1.2vw] md:text-[4.7vw]"><span class="grid h-[.95em] w-[.95em] shrink-0 place-items-center bg-vermillon text-[.6em] tracking-normal text-nuit">6</span>Livrer</h4>
+        <p class="mt-4 max-w-[32rem] text-xl leading-snug md:mt-[1.4vw] md:text-[clamp(1.15rem,1.65vw,2rem)]">L'application passe par le développement, la validation, puis la production.</p>
+      </li>
+      <li class="meth-step">
+        <h4 class="disp flex items-center gap-3 text-[3.6rem] md:gap-[1.2vw] md:text-[4.7vw]"><span class="grid h-[.95em] w-[.95em] shrink-0 place-items-center bg-vermillon text-[.6em] tracking-normal text-nuit">7</span>Faire évoluer</h4>
+        <p class="mt-4 max-w-[32rem] text-xl leading-snug md:mt-[1.4vw] md:text-[clamp(1.15rem,1.65vw,2rem)]">Les retours des utilisateurs guident les versions suivantes.</p>
+      </li>
+    </ol>
+  </div>
+  <script>
+  (() => {
+    const root = document.currentScript.parentElement.querySelector('.meth'), box = root.querySelector('.meth-stage'), cv = box.querySelector('canvas'), steps = [...root.querySelectorAll('.meth-step')];
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const roomy = matchMedia('(min-width:1024px) and (min-height:560px)'), pinned = () => !calm && roomy.matches;
+    const unit = v => v < 0 ? 0 : v > 1 ? 1 : v;
+    const progress = () => {
+      if (pinned()) {
+        const r = root.getBoundingClientRect(), p = unit(-r.top / Math.max(1, r.height - innerHeight));
+        return unit((p * 7 - .5) / 6) * 6;
+      }
+      const r0 = steps[0].getBoundingClientRect(), r1 = steps[6].getBoundingClientRect(), ref = innerHeight * (innerWidth >= 1024 ? .5 : .76);
+      const c0 = r0.top + r0.height / 2, c1 = r1.top + r1.height / 2;
+      return unit((ref - c0) / (c1 - c0)) * 6;
+    };
+    if (!calm) {
+      let active = -1;
+      const sync = () => {
+        const n = Math.round(progress());
+        if (n === active) return;
+        active = n; steps.forEach((s, i) => s.classList.toggle('on', i === n));
+      };
+      root.classList.add('live'); sync();
+      addEventListener('scroll', sync, { passive: true }); addEventListener('resize', sync);
+      steps.forEach((s, i) => s.addEventListener('click', () => {
+        if (!pinned() || i === active) return;
+        const r = root.getBoundingClientRect();
+        scrollTo({ top: r.top + scrollY + (i + .5) / 7 * (r.height - innerHeight), behavior: 'smooth' });
+      }));
+    }
+    let done = false;
+    const init = () => {
+      if (done || !window.THREE) return;
+      done = true;
+      let gl;
+      try { gl = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true }); } catch (e) { return; }
+      gl.setPixelRatio(Math.min(devicePixelRatio || 1, 1.75));
+      gl.shadowMap.enabled = true; gl.shadowMap.type = THREE.PCFSoftShadowMap;
+      const N = 216, PI = Math.PI, TAU = PI * 2;
+      const clamp = v => v < 0 ? 0 : v > 1 ? 1 : v, mix = (a, b, t) => a + (b - a) * t, smooth = (a, b, v) => { v = clamp((v - a) / (b - a)); return v * v * (3 - 2 * v); };
+      const rgb = h => { const c = new THREE.Color(h); return [c.r, c.g, c.b]; };
+      const K = { b: rgb('#4B0A1F'), l: rgb('#8A1A3D'), w: rgb('#FFFFFF'), a: rgb('#7FA6E6'), v: rgb('#FF4D2E') }, six = [K.w, K.a, K.b, K.w, K.l, K.a];
+      let s = 48271; const rnd = () => (s = s * 16807 % 2147483647) / 2147483647, rd = [];
+      for (let i = 0; i < N; i++) rd.push([rnd() * TAU, Math.acos(2 * rnd() - 1), Math.cbrt(rnd()), rnd(), rnd() - .5, rnd() - .5]);
+
+      const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(30, 1, .1, 60), group = new THREE.Group();
+      cam.position.set(0, 1.7, 12); cam.lookAt(0, 0, 0); scene.add(group);
+      scene.add(new THREE.HemisphereLight(0xffffff, 0xaec6ec, 1.9));
+      const sun = new THREE.DirectionalLight(0xffffff, 2.3); sun.position.set(-3.5, 8, 6); sun.castShadow = true;
+      sun.shadow.mapSize.set(1024, 1024); sun.shadow.bias = -.0006; sun.shadow.normalBias = .02; sun.shadow.radius = 5;
+      Object.assign(sun.shadow.camera, { left: -5, right: 5, top: 5, bottom: -5, near: 1, far: 22 });
+      scene.add(sun, sun.target);
+      const floor = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.ShadowMaterial({ color: 0x4b0a1f, opacity: .2 }));
+      floor.rotation.x = -PI / 2; floor.receiveShadow = true; scene.add(floor);
+
+      const b = .055, h = .5 - b, sh = new THREE.Shape();
+      sh.moveTo(-h, -h); sh.lineTo(h, -h); sh.lineTo(h, h); sh.lineTo(-h, h); sh.closePath();
+      const geo = new THREE.ExtrudeGeometry(sh, { depth: 1 - 2 * b, bevelEnabled: true, bevelThickness: b, bevelSize: b, bevelSegments: 2, steps: 1 }); geo.center();
+      const mesh = new THREE.InstancedMesh(geo, new THREE.MeshStandardMaterial({ roughness: .5, metalness: 0 }), N);
+      mesh.instanceColor = new THREE.InstancedBufferAttribute(new Float32Array(N * 3), 3);
+      mesh.castShadow = mesh.receiveShadow = true; mesh.frustumCulled = false; group.add(mesh);
+      const lead = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: '#FF4D2E', roughness: .4 })); lead.castShadow = true; group.add(lead);
+
+      const put = (o, x, y, z, a, b, c, rx, ry, rz, k) => { o[0] = x; o[1] = y; o[2] = z; o[3] = a; o[4] = b; o[5] = c; o[6] = rx; o[7] = ry; o[8] = rz; o[9] = k[0]; o[10] = k[1]; o[11] = k[2]; };
+      const LEN = [0, 6, 0, 0, 10, 9, 7, 0, 10, 9, 5, 0, 10, 8, 0, 0, 0, 0];
+      const F = [
+        (i, t, o) => { const d = rd[i], r = .7 + 2 * d[2], q = .13 + .25 * d[3], a = d[0] + t * .06; put(o, r * Math.sin(d[1]) * Math.cos(a) * 1.15, r * Math.cos(d[1]) * .92 + Math.sin(t * .7 + i) * .08, r * Math.sin(d[1]) * Math.sin(a), q, q, q, d[4] * 4 + Math.sin(t * .3 + i) * .4, d[5] * 4 + Math.cos(t * .25 + i) * .4, 0, six[i % 6]); },
+        (i, t, o) => { const c = i % 12, r = i / 12 | 0, ink = c >= 1 && c <= LEN[r]; put(o, (c - 5.5) * .27, (8.5 - r) * .27, (ink ? .06 : 0) + Math.sin(t * .9 + c * .35 + r * .22) * .05, .262, .262, .07, 0, 0, 0, ink ? K.b : K.w); },
+        (i, t, o) => { const L = i / 36 | 0, c = i % 6, r = (i % 36) / 6 | 0; put(o, (c - 2.5) * .46, (L - 2.5) * .74 + Math.sin(t * .9 + L * .6) * .05, (r - 2.5) * .46, .435, .13, .435, 0, 0, 0, six[L]); },
+        (i, t, o) => {
+          const L = i / 36 | 0, j = i % 36, a = L / 6 * TAU + t * .12, X = Math.cos(a) * 2.05, Z = Math.sin(a) * 2.05;
+          if (j > 33) { const e = (Math.sin(t * 1.5 + L * 1.1 + (j - 34) * PI) + 1) / 2; put(o, X * e, .3 + Math.sin(e * PI) * .9, Z * e, .17, .17, .17, 0, 0, 0, K.v); return; }
+          const y = j / 9 | 0; put(o, X + (j % 3 - 1) * .29, (y - 1.5) * .29 + Math.max(0, Math.sin(t * 1.3 + L + y * .5)) * .11 * y, Z + ((j / 3 | 0) % 3 - 1) * .29, .268, .268, .268, 0, 0, 0, six[L]);
+        },
+        (i, t, o) => { const c = i % 18, r = i / 18 | 0, x = (c - 8.5) * .3, d = x - Math.sin(t * .6) * 2.9, f = smooth(-.45, .45, d); put(o, x, (5.5 - r) * .3, Math.sin(f * PI) * .35, .278, .278, .07, 0, f * PI, 0, d < 0 ? K.b : K.w); },
+        (i, t, o) => { const B = i / 72 | 0, j = i % 72, g = [.21, .28, .342][B]; put(o, (B - 1) * 1.95 + (j % 4 - 1.5) * .35, ((j / 12 | 0) - 2.5) * .35 + (B - 1) * .45, ((j / 4 | 0) % 3 - 1) * .35, g, g, g, 0, B ? 0 : Math.sin(t + j) * .25, 0, [K.w, K.a, K.b][B]); },
+        (i, t, o) => { const u = i % 6, a = (i / 6 | 0) / 36 * TAU + t * .22, q = u / 6 * TAU + a * 2, R = 1.95 + .55 * Math.cos(q); put(o, R * Math.cos(a), R * Math.sin(a), .55 * Math.sin(q), .265, .265, .265, 0, 0, a % (PI / 2), six[u]); }
+      ];
+      const P = [
+        t => [0, Math.sin(t) * .1, 0, .5, .5, .5],
+        t => [.95, -1.95, .16, .62, .3, .12],
+        t => [0, 2.5 + Math.sin(t * 1.4) * .1, 0, .42, .42, .42],
+        t => [0, 0, 0, .8, .8, .8],
+        t => [Math.sin(t * .6) * 2.9, 0, .1, .06, 4, .5],
+        t => { const e = t * .3 % 1; return [mix(-1.95, 1.95, e), 1.35 + mix(-.45, .45, e) + Math.pow(Math.sin(e * TAU), 2) * .35, 0, .34, .34, .34]; },
+        t => [0, 0, 0, .62, .62, .62]
+      ];
+      const G = [[.08, -.3], [-.08, -.5], [.32, .75], [.42, .3], [-.04, -.42], [.18, -.55], [.22, -.5]], spin = [1, 0, 1, 1, 0, 0, 1];
+
+      let wide = true, base = 1, gx = 0, cur = 0, mx = 0, my = 0, ax = 0, ay = 0, on = false;
+      const size = () => {
+        const w = box.clientWidth, hh = box.clientHeight; if (!w || !hh) return;
+        gl.setSize(w, hh, false); cam.aspect = w / hh; cam.updateProjectionMatrix();
+        wide = innerWidth >= 1024;
+        const vh = 2 * 12.1 * Math.tan(PI / 12), vw = vh * cam.aspect;
+        base = wide ? Math.min(1.02, vw * .51 / 5.3) : Math.min(vw / 6, vh / 6.3); gx = wide ? vw * .235 : 0;
+        floor.position.y = -2.95 * base; sun.target.position.x = gx; sun.position.x = gx - 3.5;
+      };
+      const A = new Float32Array(12), Q = new Float32Array(12), O = new Float32Array(12), dm = new THREE.Object3D();
+      const frame = ms => {
+        if (!on) return;
+        requestAnimationFrame(frame);
+        const t = calm ? 2 : ms / 1000, goal = progress();
+        cur += (goal - cur) * (calm ? 1 : .13);
+        const k = Math.min(5, Math.floor(cur)), f = cur - k, m = calm ? Math.round(f) : smooth(.2, .8, f);
+        for (let i = 0; i < N; i++) {
+          const d = rd[i], e = smooth(0, 1, m * 1.55 - d[3] * .55);
+          if (e < 1) F[k](i, t, A);
+          if (e > 0) F[k + 1](i, t, Q);
+          for (let j = 0; j < 12; j++) O[j] = e <= 0 ? A[j] : e >= 1 ? Q[j] : A[j] + (Q[j] - A[j]) * e;
+          const w = Math.sin(e * PI);
+          dm.position.set(O[0] + w * d[4] * 1.7, O[1] + w * d[5] * 1.7, O[2] + w * 1.1);
+          dm.rotation.set(O[6] + w * d[5] * 2, O[7] + w * d[4] * 2, O[8]);
+          dm.scale.set(O[3], O[4], O[5]); dm.updateMatrix(); mesh.setMatrixAt(i, dm.matrix);
+          mesh.instanceColor.setXYZ(i, O[9], O[10], O[11]);
+        }
+        mesh.instanceMatrix.needsUpdate = mesh.instanceColor.needsUpdate = true;
+        const u = P[k](t), v = P[k + 1](t), L = u.map((n, i) => mix(n, v[i], m));
+        lead.position.set(L[0], L[1], L[2]); lead.scale.set(L[3], L[4], L[5]);
+        const sp = mix(spin[k], spin[k + 1], m); lead.rotation.set(sp * Math.sin(t * .6) * .5, sp * Math.sin(t * .5) * .9, 0);
+        ax += (mx - ax) * .06; ay += (my - ay) * .06;
+        group.position.x = gx; group.scale.setScalar(base);
+        group.rotation.set(mix(G[k][0], G[k + 1][0], m) + ay * .16, mix(G[k][1], G[k + 1][1], m) + ax * .3, 0);
+        gl.render(scene, cam);
+      };
+      root.addEventListener('pointermove', e => { if (calm) return; mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; }, { passive: true });
+      size(); new ResizeObserver(size).observe(box);
+      new IntersectionObserver(([e]) => { const was = on; on = e.isIntersecting; if (on && !was) requestAnimationFrame(frame); }, { rootMargin: '10%' }).observe(box);
+    };
+    init(); addEventListener('DOMContentLoaded', init); addEventListener('load', init);
+  })();
+  </script>
+</section>
+
+<section id="realisations" class="relative bg-nuit">
+  <style>
+  .rea-h{transform-origin:left}
+  .pan{position:var(--pos,relative);top:min(0px,calc(100svh - var(--h,100svh)))}
+  .pan-in{position:relative;display:flex;flex-direction:column;min-height:100svh;padding:5.5rem 1.25rem 2rem;transform-origin:50% 100%}
+  .pan-in::after{content:"";position:absolute;inset:0;background:#1D040C;opacity:0;pointer-events:none}
+  @media (min-width:768px){.pan-in{padding:6rem 2vw 2vw}}
+  @media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+    .rea-h{animation:reaH linear both;animation-timeline:view();animation-range:entry 0% cover 50%}
+    .pans{timeline-scope:--p2,--p3,--p4}
+    .pan2{view-timeline-name:--p2}.pan3{view-timeline-name:--p3}.pan4{view-timeline-name:--p4}
+    .pan1 .pan-in,.pan2 .pan-in,.pan3 .pan-in{animation:panOut linear both;animation-range:entry 0% entry 100%}
+    .pan1 .pan-in::after,.pan2 .pan-in::after,.pan3 .pan-in::after{animation:panDim linear both;animation-range:entry 0% entry 100%}
+    .pan1 .pan-in,.pan1 .pan-in::after{animation-timeline:--p2}
+    .pan2 .pan-in,.pan2 .pan-in::after{animation-timeline:--p3}
+    .pan3 .pan-in,.pan3 .pan-in::after{animation-timeline:--p4}
+  }}
+  @keyframes reaH{from{transform:translateX(38vw)}to{transform:none}}
+  @keyframes panOut{to{transform:scale(.92)}}
+  @keyframes panDim{to{opacity:.62}}
+  </style>
+  <div class="px-5 pb-8 pt-20 text-ciel md:px-[2vw] md:pb-[2vw] md:pt-[6vw]">
+    <h2 class="rea-h disp text-[20vw] md:text-[11vw] md:!leading-[.95]">Réalisations</h2>
+  </div>
+  <div class="pans relative">
+
+    <article class="pan pan1">
+      <div class="pan-in bg-brume text-bordeaux">
+        <style>
+        .towers{flex:1;display:flex;align-items:flex-end;gap:.5rem;min-height:17rem;overflow:clip}
+        .tw{position:relative;flex:1;height:var(--h);padding:.55rem;background:var(--c);display:flex;flex-direction:column;gap:.45rem}
+        .tw b{display:block;background:currentColor;opacity:.9}
+        .bit{position:absolute;left:.55rem;bottom:.55rem;width:1.15rem;height:1.15rem;background:#FF4D2E}
+        .base{position:relative;display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:#EEF3FC;isolation:isolate}
+        .base span{display:flex;align-items:center;min-height:3.4rem;padding:.5rem .8rem;background:#4B0A1F;color:#EEF3FC;font-weight:600;line-height:1.1}
+        .base span:last-child{grid-column:1/-1}
+        .base::after{content:"";position:absolute;inset:0;background:#FF4D2E;opacity:0;mix-blend-mode:screen;pointer-events:none}
+        @media (min-width:768px){.towers{gap:.9vw}.tw{padding:.9vw;gap:.7vw}.bit{left:.9vw;bottom:.9vw;width:1.6vw;height:1.6vw}.base{grid-template-columns:repeat(12,1fr)}.base span{grid-column:span 4;min-height:4.2rem;padding:.5rem 1rem}.base span:nth-child(-n+4){grid-column:span 3}.base span:last-child{grid-column:span 4}}
+        @media (prefers-reduced-motion:no-preference){
+          .bit{animation:bitTo 6s var(--e) infinite both}
+          .bit.src{animation-name:bitFrom}
+          .base::after{animation:baseOn 6s ease-in-out infinite both}
+          @supports (animation-timeline:view()){.tw{animation:twUp cubic-bezier(.16,1,.3,1) both;animation-timeline:view();animation-range:entry var(--r,0%) entry 100%}}
+        }
+        @keyframes twUp{from{transform:translateY(100%)}to{transform:none}}
+        @keyframes bitFrom{0%,10%{opacity:1;transform:translateY(-10rem)}34%,92%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+        @keyframes bitTo{0%,44%{opacity:0;transform:translateY(3rem)}58%,92%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+        @keyframes baseOn{0%,30%{opacity:0}38%{opacity:.55}54%,100%{opacity:0}}
+        </style>
+        <div class="grid flex-1 gap-8 lg:grid-cols-12 lg:gap-[3vw]">
+          <div class="flex flex-col justify-between gap-7 lg:col-span-5">
+            <h3 class="reveal disp text-[3.1rem] md:text-[4vw]">Un socle commun pour toutes les applications</h3>
+            <div class="space-y-4 text-lg leading-relaxed lg:text-[clamp(1rem,1.25vw,1.5rem)] lg:leading-normal">
+              <p class="reveal">J'ai conçu le point de départ de toutes nos applications. Il réunit une interface cohérente, la connexion Microsoft, la gestion des droits, les tests, le déploiement automatisé, la documentation et les règles suivies par les agents IA. Une nouvelle application démarre ainsi sur des bases solides, et l'équipe se concentre dès le premier jour sur le besoin métier.</p>
+              <p class="reveal">Cinq applications partagent aujourd'hui ce socle. Il évolue par versions, et une amélioration trouvée dans une application profite à toutes les autres.</p>
+              <p class="reveal border-t border-bordeaux/25 pt-4 text-base"><strong>Technologies</strong> React, TypeScript, Node.js, PostgreSQL, Docker, Terraform, GitHub Actions, Azure</p>
+            </div>
+          </div>
+          <div class="flex flex-col lg:col-span-7" aria-label="Schéma : cinq applications reposent sur un socle commun" role="img">
+            <div class="towers">
+              <div class="tw text-bordeaux" style="--h:66%;--c:#C6D8F3"><b class="h-2 w-1/2"></b><b class="h-[24%] w-full !opacity-20"></b><b class="h-[16%] w-2/3 !opacity-40"></b><i class="bit"></i></div>
+              <div class="tw text-ciel" style="--h:94%;--c:#4B0A1F"><b class="h-2 w-2/3"></b><b class="h-[14%] w-full !opacity-30"></b><b class="h-[14%] w-full !opacity-30"></b><b class="h-[20%] w-1/2"></b><i class="bit src"></i></div>
+              <div class="tw text-nuit" style="--h:52%;--c:#8FB2EA"><b class="h-2 w-1/3"></b><b class="h-[34%] w-full !opacity-25"></b><i class="bit"></i></div>
+              <div class="tw text-brume" style="--h:80%;--c:#7A1232"><b class="h-2 w-3/4"></b><b class="h-[30%] w-full !opacity-25"></b><b class="h-[10%] w-full"></b><i class="bit"></i></div>
+              <div class="tw text-bordeaux" style="--h:60%;--c:#C6D8F3"><b class="h-2 w-1/2"></b><b class="h-[14%] w-full !opacity-40"></b><b class="h-[22%] w-3/4 !opacity-20"></b><i class="bit"></i></div>
+            </div>
+            <div class="base"><span>Interface cohérente</span><span>Connexion Microsoft</span><span>Gestion des droits</span><span>Tests</span><span>Déploiement automatisé</span><span>Documentation</span><span>Règles des agents IA</span></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="pan pan2">
+      <div class="pan-in bg-bordeaux text-ciel">
+        <style>
+        .ia-b{transition:background-color .4s var(--e),color .4s var(--e),transform .4s var(--e)}
+        .ia-b:hover{transform:translateY(-3px)}
+        .ia-b:active{transform:none}
+        .ia-row i{display:block;height:.55rem;background:#4B0A1F;transform-origin:left}
+        @media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+          .ia-row i{animation:iaBar cubic-bezier(.16,1,.3,1) both;animation-timeline:view();animation-range:entry 0% cover 34%}
+          .ia-log{animation:iaLog cubic-bezier(.16,1,.3,1) both;animation-timeline:view();animation-range:entry 0% entry 100%}
+        }}
+        @keyframes iaBar{from{transform:scaleX(0)}to{transform:none}}
+        @keyframes iaLog{from{transform:translate(4rem,4rem) rotate(5deg)}to{transform:none}}
+        </style>
+        <div class="grid flex-1 items-center gap-10 lg:grid-cols-12 lg:gap-[3.5vw]">
+          <div class="ia relative order-2 lg:order-1 lg:col-span-7 lg:pb-[5vw] lg:pr-[7vw]">
+            <div class="reveal bg-brume p-5 text-nuit md:p-[1.8vw]">
+              <div class="flex items-baseline justify-between border-b border-nuit/20 pb-3"><span class="font-tall text-2xl">Assistant IA</span><span class="text-sm">Démonstration</span></div>
+              <p class="ml-auto mt-5 w-fit max-w-[85%] bg-ciel px-4 py-3 text-lg leading-snug">Prépare ma saisie des temps pour juin.</p>
+              <p class="mt-5 max-w-[34rem] text-lg leading-snug">La saisie est prête dans Suivi des temps, avec vos droits. Elle ne sera enregistrée qu'après votre accord.</p>
+              <div class="mt-5 space-y-3">
+                <div class="ia-row"><div class="mb-1 flex justify-between"><span>Projet A</span><span class="font-semibold tabular-nums">12 jours</span></div><i class="w-full"></i></div>
+                <div class="ia-row"><div class="mb-1 flex justify-between"><span>Projet B</span><span class="font-semibold tabular-nums">6 jours</span></div><i class="w-1/2"></i></div>
+                <div class="ia-row"><div class="mb-1 flex justify-between"><span>Projet C</span><span class="font-semibold tabular-nums">4 jours</span></div><i class="w-1/3"></i></div>
+              </div>
+              <div class="mt-6 flex gap-3">
+                <button type="button" class="ia-b min-h-12 bg-vermillon px-6 font-semibold text-nuit" data-say="Validée par l'utilisateur, saisie enregistrée">Valider</button>
+                <button type="button" class="ia-b min-h-12 bg-white px-6 font-semibold text-nuit" data-say="Refusée par l'utilisateur, rien n'est enregistré">Refuser</button>
+              </div>
+            </div>
+            <div class="ia-log -mt-4 ml-8 bg-vermillon p-5 text-nuit lg:absolute lg:bottom-0 lg:right-0 lg:m-0 lg:w-[22rem]">
+              <p class="font-tall text-2xl leading-none">Journal</p>
+              <ol class="mt-3 space-y-1.5 leading-snug">
+                <li>Lecture autorisée par les droits</li>
+                <li>Proposition préparée</li>
+                <li class="ia-state font-semibold" aria-live="polite">En attente de validation humaine</li>
+              </ol>
+            </div>
+          </div>
+          <div class="order-1 space-y-6 lg:order-2 lg:col-span-5">
+            <h3 class="reveal disp text-[3.1rem] text-white md:text-[4vw]">Des agents IA au service des métiers</h3>
+            <div class="space-y-4 text-lg leading-relaxed lg:text-[clamp(1rem,1.25vw,1.5rem)] lg:leading-normal">
+              <p class="reveal">Je contribue à l'assistant IA interne de Ceva et je rends les applications métier utilisables par des agents. L'objectif est que chaque collaborateur puisse demander à son assistant de consulter une information ou de préparer une action, avec ses propres droits et sous son contrôle.</p>
+              <p class="reveal">J'ai également conçu deux prototypes de plateforme d'agents hébergée en interne, avec une attention particulière à la sécurité, à la traçabilité et à la montée en charge.</p>
+              <p class="reveal border-t border-ciel/30 pt-4 text-base"><strong class="text-white">Technologies</strong> MCP, LibreChat, Kubernetes, Temporal, Redis, Terraform</p>
+            </div>
+          </div>
+        </div>
+        <script>
+        (() => {
+          const w = document.currentScript.parentElement.querySelector('.ia'), s = w.querySelector('.ia-state');
+          w.querySelectorAll('[data-say]').forEach(b => b.addEventListener('click', () => {
+            s.textContent = b.dataset.say;
+            s.animate([{ opacity: 0, transform: 'translateX(1.5rem)' }, { opacity: 1, transform: 'none' }], { duration: 700, easing: 'cubic-bezier(.16,1,.3,1)' });
+          }));
+        })();
+        </script>
+      </div>
+    </article>
+
+    <article class="pan pan3">
+      <div class="pan-in bg-vermillon text-nuit">
+        <style>
+        .cdz{--c1:#FFFFFF;--c2:#1D040C;--c3:#FF4D2E}
+        .cdz[data-m="1"]{--c1:#123B2E;--c2:#EAF4DC;--c3:#F2B84B}
+        .cdz[data-m="2"]{--c1:#F6CF45;--c2:#221704;--c3:#221704}
+        .cdz[data-m="3"]{--c1:#0F1D55;--c2:#E9EFFF;--c3:#8FB2EA}
+        .cdz-v{background:var(--c1);color:var(--c2)}
+        .cdz-hero{display:flex;gap:4%}
+        .cdz[data-m="1"] .cdz-hero,.cdz[data-m="3"] .cdz-hero{flex-direction:row-reverse}
+        .cdz [data-model]{transition:background-color .4s var(--e),color .4s var(--e)}
+        .cdz [data-model]:hover{background:rgba(198,216,243,.25)}
+        .cdz [data-model][aria-pressed=true]{background:#C6D8F3;color:#1D040C}
+        @media (prefers-reduced-motion:no-preference){.bk{animation:bk .9s var(--e) both;animation-delay:calc(var(--o)*.3s)}}
+        @keyframes bk{from{opacity:0;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(0)}}
+        </style>
+        <div class="grid flex-1 content-between gap-8 lg:grid-cols-12 lg:gap-x-[3vw] lg:gap-y-0">
+          <h3 class="reveal disp text-[25vw] !leading-[.85] md:text-[10.5vw] lg:col-span-12">Codyz AI</h3>
+          <div class="flex flex-col justify-end gap-5 text-lg leading-relaxed lg:col-span-4 lg:pt-[2vw] lg:text-[clamp(1rem,1.25vw,1.5rem)] lg:leading-normal">
+            <p class="reveal">Codyz AI transforme une description en site web, sous les yeux de l'utilisateur. Il choisit son modèle d'IA, voit son site se construire en temps réel, le modifie, puis le publie en un clic. Le produit gère aussi le référencement, les abonnements et les paiements en ligne.</p>
+            <p class="reveal">Je l'ai conçu et développé seul. Il est commercialisé depuis avril 2025 et a trouvé ses premiers abonnés payants.</p>
+            <p class="reveal border-t border-nuit/30 pt-4 text-base"><strong>Technologies</strong> React, TypeScript, Node.js, MongoDB, WebSocket, AWS, Stripe, API d'OpenAI, d'Anthropic, de Google et de xAI</p>
+            <div><a href="https://codyzai.com/" target="_blank" rel="noopener" class="btn bg-nuit text-brume" style="--h:#EEF3FC;--hc:#1D040C">Ouvrir Codyz AI</a></div>
+          </div>
+          <div class="reveal lg:col-span-8 lg:-mt-[3.6vw]">
+            <div class="cdz grid bg-nuit text-brume shadow-[0_2.5rem_5rem_-2rem_rgba(75,10,31,.75)] md:grid-cols-[minmax(0,17fr)_minmax(0,30fr)]" data-m="0">
+              <div class="flex flex-col gap-4 p-4 md:p-[1.4vw]">
+                <p class="bg-white/10 p-3 leading-snug md:p-4 md:text-[clamp(1rem,1.15vw,1.35rem)]">Crée le site de mon atelier de réparation de vélos à Bordeaux.</p>
+                <div class="grid grid-cols-2 gap-px bg-white/15 p-px">
+                  <button type="button" data-model="" aria-pressed="true" class="min-h-11 bg-nuit px-2 font-semibold">OpenAI</button>
+                  <button type="button" data-model="" aria-pressed="false" class="min-h-11 bg-nuit px-2 font-semibold">Anthropic</button>
+                  <button type="button" data-model="" aria-pressed="false" class="min-h-11 bg-nuit px-2 font-semibold">Google</button>
+                  <button type="button" data-model="" aria-pressed="false" class="min-h-11 bg-nuit px-2 font-semibold">xAI</button>
+                </div>
+                <div class="mt-auto flex items-center justify-between gap-3">
+                  <span class="cdz-st" aria-live="polite">Aperçu</span>
+                  <button type="button" class="cdz-pub btn bg-vermillon text-nuit" style="--h:#C6D8F3">Publier</button>
+                </div>
+              </div>
+              <div class="cdz-v m-2 flex min-h-[19rem] flex-col gap-3 p-4 md:min-h-[min(29vw,52svh)] md:gap-[1vw] md:p-[1.5vw] md:ml-0">
+                <div class="bk flex items-center justify-between" style="--o:0"><span class="font-tall text-xl md:text-[1.7vw]">L'atelier</span><span class="flex gap-3 text-xs md:text-sm"><span>Réparations</span><span>Tarifs</span><span>Contact</span></span></div>
+                <div class="cdz-hero flex-1">
+                  <div class="flex flex-1 flex-col justify-between gap-3">
+                    <p class="bk font-tall text-[2.1rem] leading-[.92] md:text-[3.6vw]" style="--o:1">Votre vélo, prêt à repartir</p>
+                    <span class="bk w-fit px-3 py-2 text-sm font-semibold" style="--o:2;background:var(--c3);color:var(--c1)">Prendre rendez-vous</span>
+                  </div>
+                  <div class="bk w-[46%]" style="--o:2"><img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&amp;fit=crop&amp;w=700&amp;q=75" alt="Cyclistes sur route, image du site de démonstration" loading="lazy" class="h-full w-full object-cover"></div>
+                </div>
+                <div class="grid grid-cols-3 gap-2 text-xs font-semibold md:gap-[1vw] md:text-sm">
+                  <span class="bk border-t-2 pt-2" style="--o:3;border-color:var(--c3)">Freins</span><span class="bk border-t-2 pt-2" style="--o:3.6;border-color:var(--c3)">Roues</span><span class="bk border-t-2 pt-2" style="--o:4.2;border-color:var(--c3)">Révision</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <script>
+        (() => {
+          const d = document.currentScript.parentElement.querySelector('.cdz'), b = [...d.querySelectorAll('[data-model]')], st = d.querySelector('.cdz-st'), pub = d.querySelector('.cdz-pub');
+          const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+          let i = 0, auto = !calm, timer = 0;
+          const pick = n => {
+            i = n; d.dataset.m = n; st.textContent = 'Aperçu';
+            b.forEach((x, k) => x.setAttribute('aria-pressed', k === n));
+            d.querySelectorAll('.bk').forEach(e => e.getAnimations().forEach(a => { a.currentTime = 0; a.play(); }));
+          };
+          b.forEach((x, k) => x.addEventListener('click', () => { auto = false; pick(k); }));
+          pub.addEventListener('click', () => { auto = false; st.textContent = 'Site en ligne'; });
+          new IntersectionObserver(([e]) => {
+            clearInterval(timer);
+            if (e.isIntersecting && auto) { pick(i); timer = setInterval(() => auto ? pick((i + 1) % 4) : clearInterval(timer), 5200); }
+          }, { threshold: .35 }).observe(d);
+        })();
+        </script>
+      </div>
+    </article>
+
+    <article class="pan pan4">
+      <div class="pan-in bg-nuit text-ciel">
+        <style>
+        .app{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:1.6rem;padding:1.2rem;transition:transform .7s var(--e)}
+        .app:hover{transform:translateY(-6px)}
+        .app h4{font-family:"Special Gothic Condensed One","Arial Narrow",sans-serif;font-size:clamp(2rem,2.7vw,3.4rem);line-height:.95}
+        @media (min-width:768px){.app{padding:1.4vw}}
+        .cal{display:grid;grid-template-columns:repeat(11,1fr);gap:4px}
+        .cal i{aspect-ratio:1;max-height:3rem;width:100%;background:#4B0A1F}
+        .bars{display:flex;align-items:flex-end;gap:5px;height:5.5rem}
+        .bars i{flex:1;height:var(--h);background:currentColor;transform-origin:bottom}
+        .flow{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:3px;font-weight:600;line-height:1.1}
+        .flow span{display:flex;align-items:flex-end;min-height:4.6rem;padding:.7rem;background:#4B0A1F;color:#EEF3FC}
+        .flow b{position:absolute;top:.7rem;left:.7rem;width:1rem;height:1rem;background:#FF4D2E}
+        .chain{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+        .chain i{display:grid;place-items:center;height:3.4rem;background:rgba(198,216,243,.18)}
+        .live{position:relative;display:grid;gap:.5rem;font-weight:600}
+        .live p{padding:.35rem .6rem;background:#4B0A1F;color:#EEF3FC;transform-origin:left}
+        .live b{position:absolute;padding:.15rem .45rem;font-size:.8rem;background:#FF4D2E;color:#1D040C}
+        @media (prefers-reduced-motion:no-preference){
+          .cal i{animation:calOn 5s var(--e) infinite both;animation-delay:calc(var(--n)*.09s)}
+          .bars i{animation:barUp 3.4s ease-in-out infinite alternate both;animation-delay:calc(var(--n)*-.6s)}
+          .flow b{animation:flow 5s var(--e) infinite both}
+          .chain i{animation:chain 5s ease-in-out infinite both;animation-delay:calc(var(--n)*.6s)}
+          .live b:nth-of-type(1){animation:cur1 7s ease-in-out infinite both}
+          .live b:nth-of-type(2){animation:cur2 8s ease-in-out infinite both}
+        }
+        @keyframes calOn{0%{opacity:.15;transform:scale(.6)}14%,86%{opacity:1;transform:none}100%{opacity:.15;transform:scale(.6)}}
+        @keyframes barUp{from{transform:scaleY(.45)}to{transform:none}}
+        @keyframes flow{0%,14%{left:.7rem;transform:none}36%,52%{left:.7rem;transform:translateX(calc(var(--fw,8rem)))}74%,100%{left:.7rem;transform:translateX(calc(var(--fw,8rem)*2))}}
+        @keyframes chain{0%{background-color:rgba(198,216,243,.18)}16%,80%{background-color:#FF4D2E}100%{background-color:rgba(198,216,243,.18)}}
+        @keyframes cur1{0%,100%{transform:none}35%{transform:translate(-4.5rem,2.6rem)}70%{transform:translate(1rem,4.4rem)}}
+        @keyframes cur2{0%,100%{transform:none}40%{transform:translate(3.5rem,-2.4rem)}72%{transform:translate(-1.4rem,-3.6rem)}}
+        .flow{container-type:inline-size}.flow b{--fw:33.6cqw}
+        </style>
+        <div class="grid gap-5 lg:grid-cols-12 lg:items-end lg:gap-x-[3vw]">
+          <h3 class="reveal disp text-[2.9rem] text-white md:text-[3.5vw] lg:col-span-7">Des applications métier pour remplacer Excel et les outils vieillissants</h3>
+          <div class="reveal space-y-3 text-lg leading-snug lg:col-span-5 lg:text-[clamp(1rem,1.15vw,1.35rem)]">
+            <p>J'ai conçu ou reconstruit cinq applications d'entreprise sur mesure.</p>
+            <p class="text-base"><strong class="text-white">Technologies</strong> React, TypeScript, Node.js, Express, Prisma, PostgreSQL, BigQuery, Microsoft Graph, Docker, Azure</p>
+          </div>
+        </div>
+        <div class="mt-7 grid flex-1 gap-2.5 md:grid-cols-6 md:gap-[.7vw] lg:mt-[2vw]">
+          <div class="app bg-ciel text-bordeaux md:col-span-3">
+            <div class="cal" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i><i style="--n:10"></i><i style="--n:11"></i><i style="--n:12"></i><i style="--n:13"></i><i style="--n:14"></i><i style="--n:15"></i><i style="--n:16"></i><i style="--n:17"></i><i style="--n:18"></i><i style="--n:19"></i><i style="--n:20"></i><i style="--n:21"></i></div>
+            <div><h4>Suivi des temps</h4><p class="mt-1.5 max-w-[32rem] leading-snug">Une saisie mensuelle simple et rapide, utilisée par l'ensemble de l'IT.</p></div>
+          </div>
+          <div class="app bg-brume text-bordeaux md:col-span-3">
+            <div class="flow" aria-hidden="true"><span>Demande</span><span>Approbation</span><span>Décision dans Outlook</span><b></b></div>
+            <div><h4>Gestion d'événements</h4><p class="mt-1.5 max-w-[32rem] leading-snug">Un parcours complet, de la demande à l'approbation, avec une décision possible directement depuis Outlook.</p></div>
+          </div>
+          <div class="app bg-vermillon text-nuit md:col-span-2">
+            <div class="bars" aria-hidden="true"><i style="--h:42%;--n:1"></i><i style="--h:66%;--n:3"></i><i style="--h:54%;--n:5"></i><i style="--h:88%;--n:2"></i><i style="--h:72%;--n:6"></i><i style="--h:100%;--n:4"></i><i style="--h:60%;--n:7"></i><i style="--h:84%;--n:9"></i></div>
+            <div><h4>Tableaux de bord connectés</h4><p class="mt-1.5 leading-snug">Un portail multilingue qui rend lisibles les données des équipements d'élevage, pour les équipes et les clients.</p></div>
+          </div>
+          <div class="app bg-lie text-brume md:col-span-2">
+            <div class="chain" aria-hidden="true"><i class="fa-solid fa-check" style="--n:0"></i><i class="fa-solid fa-check" style="--n:1"></i><i class="fa-solid fa-check" style="--n:2"></i><i class="fa-solid fa-check" style="--n:3"></i></div>
+            <div><h4>Gestion des investissements</h4><p class="mt-1.5 leading-snug">Une application pour centraliser les demandes du groupe et leurs circuits d'approbation.</p></div>
+          </div>
+          <div class="app bg-azur text-nuit md:col-span-2">
+            <div class="live" aria-hidden="true"><p class="w-full">Budget</p><p class="w-2/3">Dépenses</p><p class="w-5/6">Prévisions</p><b class="right-[18%] top-2">Finance</b><b class="bottom-1 left-[52%]">IT</b></div>
+            <div><h4>Pilotage budgétaire</h4><p class="mt-1.5 leading-snug">Un espace collaboratif en temps réel qui réunit budget, dépenses et prévisions.</p></div>
+          </div>
+        </div>
+      </div>
+    </article>
+    <script>
+    (() => {
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const pans = [...document.currentScript.parentElement.querySelectorAll('.pan')];
+      const set = () => pans.forEach(p => { p.style.setProperty('--h', p.offsetHeight + 'px'); p.style.setProperty('--pos', 'sticky'); });
+      set(); const ro = new ResizeObserver(set); pans.forEach(p => ro.observe(p));
+    })();
+    </script>
+  </div>
+</section>
+
+<section id="competences" class="relative bg-brume text-bordeaux">
+  <style>
+  .sk{position:relative;isolation:isolate;transition:color .45s var(--e)}
+  .sk::before{content:"";position:absolute;inset:0;z-index:-1;background:#4B0A1F;transform:scaleY(0);transform-origin:bottom;transition:transform .55s var(--e)}
+  .sk h4,.sk p{transition:transform .6s var(--e)}
+  @media (hover:hover){.sk:hover{color:#EEF3FC}.sk:hover::before{transform:none}.sk:hover h4{transform:translateX(1.1vw)}.sk:hover p{transform:translateX(-.6vw)}}
+  .mq{display:flex;width:max-content}
+  .mq ul{display:flex;align-items:center;flex:none}
+  .mq li{display:flex;align-items:center;white-space:nowrap}
+  .mq li::after{content:"";width:.34em;height:.34em;margin:0 .55em;background:#FF4D2E}
+  @media (prefers-reduced-motion:no-preference){.mq{animation:mq 38s linear infinite}.mq-w:hover .mq{animation-play-state:paused}}
+  @keyframes mq{to{transform:translateX(-50%)}}
+  .dom{transition:transform .7s var(--e)}
+  .dom:hover{transform:translateY(-6px)}
+  .dom dt{font-weight:700}
+  .dom dd{margin-bottom:.85rem;line-height:1.35}
+  .dom dd:last-child{margin-bottom:0}
+  </style>
+  <div class="px-5 pt-20 md:px-[2vw] md:pt-[7vw]">
+    <h2 class="reveal disp text-[18.5vw] md:text-[10vw]">Compétences</h2>
+    <h3 class="reveal mt-8 font-tall text-[2.6rem] leading-none md:mt-[3vw] md:text-[3.6vw]">Agentic engineering</h3>
+    <ul class="mt-5 border-b border-bordeaux/30 md:mt-[1.6vw]">
+      <li class="sk grid gap-x-[2.4vw] gap-y-1 border-t border-bordeaux/30 py-4 md:grid-cols-12 md:items-center md:py-[1.05vw]"><h4 class="font-tall text-[2rem] leading-[.98] md:col-span-6 md:text-[2.9vw]">Orchestration multi-agents</h4><p class="text-lg leading-snug md:col-span-6 md:text-[clamp(1rem,1.2vw,1.45rem)]">Un agent superviseur découpe le travail, le confie à des agents spécialisés et contrôle chaque étape avant de poursuivre.</p></li>
+      <li class="sk grid gap-x-[2.4vw] gap-y-1 border-t border-bordeaux/30 py-4 md:grid-cols-12 md:items-center md:py-[1.05vw]"><h4 class="font-tall text-[2rem] leading-[.98] md:col-span-6 md:text-[2.9vw]">Context engineering</h4><p class="text-lg leading-snug md:col-span-6 md:text-[clamp(1rem,1.2vw,1.45rem)]">Je sélectionne ce que l'agent doit savoir, au bon moment, pour obtenir des réponses plus justes et maîtriser les coûts, même sur de très grandes bases de code.</p></li>
+      <li class="sk grid gap-x-[2.4vw] gap-y-1 border-t border-bordeaux/30 py-4 md:grid-cols-12 md:items-center md:py-[1.05vw]"><h4 class="font-tall text-[2rem] leading-[.98] md:col-span-6 md:text-[2.9vw]">Prompt engineering</h4><p class="text-lg leading-snug md:col-span-6 md:text-[clamp(1rem,1.2vw,1.45rem)]">Je formule des demandes structurées, avec un contexte, un objectif, des exemples, des contraintes et un résultat attendu.</p></li>
+      <li class="sk grid gap-x-[2.4vw] gap-y-1 border-t border-bordeaux/30 py-4 md:grid-cols-12 md:items-center md:py-[1.05vw]"><h4 class="font-tall text-[2rem] leading-[.98] md:col-span-6 md:text-[2.9vw]">Développement piloté par les spécifications</h4><p class="text-lg leading-snug md:col-span-6 md:text-[clamp(1rem,1.2vw,1.45rem)]">Je transforme les échanges avec les métiers en un document de référence que les agents suivent tout au long du projet.</p></li>
+      <li class="sk grid gap-x-[2.4vw] gap-y-1 border-t border-bordeaux/30 py-4 md:grid-cols-12 md:items-center md:py-[1.05vw]"><h4 class="font-tall text-[2rem] leading-[.98] md:col-span-6 md:text-[2.9vw]">Rétro-spécification</h4><p class="text-lg leading-snug md:col-span-6 md:text-[clamp(1rem,1.2vw,1.45rem)]">J'extrais les règles métier d'un prototype ou d'une ancienne application pour la reconstruire sur des bases saines.</p></li>
+      <li class="sk grid gap-x-[2.4vw] gap-y-1 border-t border-bordeaux/30 py-4 md:grid-cols-12 md:items-center md:py-[1.05vw]"><h4 class="font-tall text-[2rem] leading-[.98] md:col-span-6 md:text-[2.9vw]">Encadrement des agents</h4><p class="text-lg leading-snug md:col-span-6 md:text-[clamp(1rem,1.2vw,1.45rem)]">Je définis les règles de code, les consignes de projet, les contrôles automatiques et les compétences spécialisées qui garantissent un résultat constant.</p></li>
+      <li class="sk grid gap-x-[2.4vw] gap-y-1 border-t border-bordeaux/30 py-4 md:grid-cols-12 md:items-center md:py-[1.05vw]"><h4 class="font-tall text-[2rem] leading-[.98] md:col-span-6 md:text-[2.9vw]">Contrôle qualité</h4><p class="text-lg leading-snug md:col-span-6 md:text-[clamp(1rem,1.2vw,1.45rem)]">Je combine tests automatisés, relectures par des agents indépendants et validation humaine.</p></li>
+      <li class="sk grid gap-x-[2.4vw] gap-y-1 border-t border-bordeaux/30 py-4 md:grid-cols-12 md:items-center md:py-[1.05vw]"><h4 class="font-tall text-[2rem] leading-[.98] md:col-span-6 md:text-[2.9vw]">Création de serveurs MCP</h4><p class="text-lg leading-snug md:col-span-6 md:text-[clamp(1rem,1.2vw,1.45rem)]">Je rends des applications métier utilisables par des agents IA, avec les droits exacts de chaque utilisateur.</p></li>
+      <li class="sk grid gap-x-[2.4vw] gap-y-1 border-t border-bordeaux/30 py-4 md:grid-cols-12 md:items-center md:py-[1.05vw]"><h4 class="font-tall text-[2rem] leading-[.98] md:col-span-6 md:text-[2.9vw]">Intégration de modèles dans des produits</h4><p class="text-lg leading-snug md:col-span-6 md:text-[clamp(1rem,1.2vw,1.45rem)]">J'ai connecté les modèles d'OpenAI, Anthropic, Google et xAI dans un même SaaS, avec des réponses diffusées en temps réel.</p></li>
+      <li class="sk grid gap-x-[2.4vw] gap-y-1 border-t border-bordeaux/30 py-4 md:grid-cols-12 md:items-center md:py-[1.05vw]"><h4 class="font-tall text-[2rem] leading-[.98] md:col-span-6 md:text-[2.9vw]">Sécurité des agents</h4><p class="text-lg leading-snug md:col-span-6 md:text-[clamp(1rem,1.2vw,1.45rem)]">Je prévois la validation humaine des actions, l'isolation du code généré, la protection contre l'injection de prompt et la traçabilité.</p></li>
+      <li class="sk grid gap-x-[2.4vw] gap-y-1 border-t border-bordeaux/30 py-4 md:grid-cols-12 md:items-center md:py-[1.05vw]"><h4 class="font-tall text-[2rem] leading-[.98] md:col-span-6 md:text-[2.9vw]">Évaluation de modèles</h4><p class="text-lg leading-snug md:col-span-6 md:text-[clamp(1rem,1.2vw,1.45rem)]">Je compare les modèles sur leur exactitude, leur rapidité et leur respect des consignes, y compris en local.</p></li>
+      <li class="sk grid gap-x-[2.4vw] gap-y-1 border-t border-bordeaux/30 py-4 md:grid-cols-12 md:items-center md:py-[1.05vw]"><h4 class="font-tall text-[2rem] leading-[.98] md:col-span-6 md:text-[2.9vw]">Choix des modèles</h4><p class="text-lg leading-snug md:col-span-6 md:text-[clamp(1rem,1.2vw,1.45rem)]">J'attribue à chaque tâche le modèle adapté, selon sa difficulté et son coût.</p></li>
+      <li class="sk grid gap-x-[2.4vw] gap-y-1 border-t border-bordeaux/30 py-4 md:grid-cols-12 md:items-center md:py-[1.05vw]"><h4 class="font-tall text-[2rem] leading-[.98] md:col-span-6 md:text-[2.9vw]">Formation et accompagnement</h4><p class="text-lg leading-snug md:col-span-6 md:text-[clamp(1rem,1.2vw,1.45rem)]">J'aide des équipes à adopter ces méthodes et à devenir autonomes.</p></li>
+    </ul>
+  </div>
+
+  <div class="mq-w mt-12 overflow-clip bg-bordeaux py-5 text-ciel md:mt-[4vw] md:py-[1.6vw]">
+    <h3 class="sr-only">Outils d'agentic engineering</h3>
+    <div class="mq font-wide text-[1.9rem] tracking-[-.03em] md:text-[3.4vw]">
+      <ul><li>Claude Code</li><li>Codex</li><li>MCP</li><li>LibreChat</li><li>LangChain</li><li>Temporal</li><li>LM Studio</li><li>API OpenAI</li><li>API Anthropic</li><li>API Google</li><li>API xAI</li></ul>
+      <ul aria-hidden="true"><li>Claude Code</li><li>Codex</li><li>MCP</li><li>LibreChat</li><li>LangChain</li><li>Temporal</li><li>LM Studio</li><li>API OpenAI</li><li>API Anthropic</li><li>API Google</li><li>API xAI</li></ul>
+    </div>
+  </div>
+
+  <div class="grid gap-2.5 px-5 pb-20 pt-10 md:grid-cols-12 md:gap-[.8vw] md:px-[2vw] md:pb-[6vw] md:pt-[3.5vw]">
+    <div class="reveal md:col-span-7"><div class="dom h-full bg-bordeaux p-5 text-ciel md:p-[2vw]">
+      <h3 class="disp text-[2.6rem] text-white md:text-[2.9vw]">Développement full stack</h3>
+      <dl class="mt-6 md:mt-[2vw] md:columns-2 md:gap-[2vw] md:text-[clamp(1rem,1.1vw,1.3rem)] [&amp;&gt;div]:break-inside-avoid [&amp;&gt;div]:pb-3">
+        <div><dt class="text-white">Front-end</dt><dd>React, TypeScript, Vite, Tailwind CSS, Recharts, i18n, accessibilité, interfaces adaptées au mobile</dd></div>
+        <div><dt class="text-white">Back-end</dt><dd>Node.js, Express, TypeScript, API REST, WebSocket, Prisma, Zod</dd></div>
+        <div><dt class="text-white">Temps réel et collaboration</dt><dd>Édition à plusieurs, synchronisation entre utilisateurs, diffusion en continu</dd></div>
+        <div><dt class="text-white">Paiement en ligne</dt><dd>Stripe, abonnements et achats uniques</dd></div>
+        <div><dt class="text-white">Intégrations</dt><dd>Microsoft Graph, Outlook, Jira, Confluence, Smartsheet</dd></div>
+      </dl>
+    </div></div>
+    <div class="reveal md:col-span-5"><div class="dom h-full bg-ciel p-5 md:p-[2vw]">
+      <h3 class="disp text-[2.6rem] md:text-[2.9vw]">Données</h3>
+      <dl class="mt-6 md:mt-[2vw] md:text-[clamp(1rem,1.1vw,1.3rem)]">
+        <dt>Bases de données</dt><dd>PostgreSQL, MongoDB, SQL, BigQuery, ClickHouse, DuckDB, Redis</dd>
+        <dt>Ingénierie des données</dt><dd>dbt, Parquet, architecture médaillon, modélisation en étoile, qualité des données, pseudonymisation</dd>
+        <dt>Visualisation</dt><dd>Recharts, Metabase, Streamlit, analyse de rapports Power BI</dd>
+      </dl>
+    </div></div>
+    <div class="reveal md:col-span-5"><div class="dom h-full bg-nuit p-5 text-ciel md:p-[2vw]">
+      <h3 class="disp text-[2.6rem] text-white md:text-[2.9vw]">Qualité et sécurité</h3>
+      <dl class="mt-6 md:mt-[2vw] md:text-[clamp(1rem,1.1vw,1.3rem)]">
+        <dt class="text-white">Tests</dt><dd>Vitest, Playwright, tests unitaires, d'intégration, de bout en bout et de charge</dd>
+        <dt class="text-white">Authentification</dt><dd>Microsoft Entra ID, SAML, OAuth</dd>
+        <dt class="text-white">Protection des données</dt><dd>Gestion des droits, journaux d'audit, OpenFGA, Cedar</dd>
+        <dt class="text-white">DevSecOps</dt><dd>Analyses de sécurité intégrées à la chaîne de livraison</dd>
+      </dl>
+    </div></div>
+    <div class="reveal md:col-span-7"><div class="dom h-full bg-white p-5 md:p-[2vw]">
+      <h3 class="disp text-[2.6rem] md:text-[2.9vw]">Cloud, infrastructure et livraison</h3>
+      <dl class="mt-6 md:mt-[2vw] md:columns-2 md:gap-[2vw] md:text-[clamp(1rem,1.1vw,1.3rem)] [&amp;&gt;div]:break-inside-avoid [&amp;&gt;div]:pb-3">
+        <div><dt>Azure</dt><dd>Web Apps, Container Registry, PostgreSQL, Key Vault, Storage, Entra ID</dd></div>
+        <div><dt>Autres plateformes</dt><dd>AWS, Cloudflare, Render, Neon</dd></div>
+        <div><dt>Infrastructure</dt><dd>Docker, Terraform, nginx, Kubernetes, Helm</dd></div>
+        <div><dt>Livraison continue</dt><dd>GitHub Actions, Gitflow, environnements de développement, de validation et de production</dd></div>
+        <div><dt>Exploitation</dt><dd>Sondes de santé, supervision, migrations de données, documentation publiée automatiquement</dd></div>
+      </dl>
+    </div></div>
+    <div class="reveal md:col-span-6"><div class="dom h-full bg-azur p-5 text-nuit md:p-[2vw]">
+      <h3 class="disp text-[2.6rem] md:text-[2.4vw]">Conception et gestion de projet</h3>
+      <ul class="mt-5 space-y-1.5 leading-snug md:mt-[1.5vw] md:text-[clamp(1rem,1.1vw,1.3rem)]">
+        <li>Animation d'ateliers, recueil du besoin et rédaction de spécifications</li>
+        <li>Architecture logicielle et modélisation de données</li>
+        <li>Expérience utilisateur, ergonomie et prototypage</li>
+        <li>Méthodes agiles, Scrum et Jira</li>
+        <li>Création, lancement et commercialisation d'un produit SaaS</li>
+      </ul>
+    </div></div>
+    <div class="reveal md:col-span-3"><div class="dom h-full bg-vermillon p-5 text-nuit md:p-[2vw]">
+      <h3 class="disp text-[2.6rem] md:text-[2.4vw]">Low-code</h3>
+      <p class="mt-5 leading-snug md:mt-[1.5vw] md:text-[clamp(1rem,1.1vw,1.3rem)]">Power Apps, Power Automate, Power Fx, SharePoint</p>
+      <p class="mt-3 leading-snug md:text-[clamp(1rem,1.1vw,1.3rem)]">Administration et gouvernance de la Power Platform (CoE)</p>
+    </div></div>
+    <div class="reveal md:col-span-3"><div class="dom h-full bg-lie p-5 text-brume md:p-[2vw]">
+      <h3 class="disp text-[2.6rem] text-white md:text-[2.4vw]">Également</h3>
+      <p class="mt-5 leading-snug md:mt-[1.5vw] md:text-[clamp(1rem,1.1vw,1.3rem)]">Utilisés en projet&nbsp;: Python, Next.js, NestJS, FastAPI, .NET</p>
+    </div></div>
+  </div>
+</section>
+
+<section id="experience" class="relative bg-ciel px-5 pb-20 pt-20 text-bordeaux md:px-[2vw] md:pb-[6vw] md:pt-[7vw]">
+  <style>
+  .xp{display:grid;gap:1.5rem 3vw;border-top:3px solid #4B0A1F;padding:1.4rem 0 3rem}
+  .xp ul li{position:relative;padding-left:1.6rem}
+  .xp ul li::before{content:"";position:absolute;left:0;top:.42em;width:.62rem;height:.62rem;background:#FF4D2E}
+  @media (min-width:1024px){.xp{grid-template-columns:repeat(12,minmax(0,1fr));padding:1.8vw 0 5vw}.xp-n{grid-column:span 5;position:sticky;top:6rem;align-self:start}.xp-t{grid-column:span 7}}
+  </style>
+  <h2 class="reveal disp mb-8 text-[21vw] md:mb-[3vw] md:text-[11vw]">Expérience</h2>
+
+  <div class="xp">
+    <div class="xp-n">
+      <h3 class="disp text-[3.4rem] md:text-[4.8vw] md:!leading-[.98]">Ceva Santé Animale</h3>
+      <p class="mt-3 text-lg font-semibold md:text-[1.35vw]">Depuis août 2025, en alternance</p>
+      <p class="mt-3 max-w-[30rem] text-lg leading-snug md:text-[clamp(1rem,1.25vw,1.5rem)]">Ceva est une multinationale de la santé animale présente dans près de 50 pays. Je travaille au siège, dans l'équipe IT qui développe les applications sur mesure.</p>
+    </div>
+    <div class="xp-t space-y-10 text-lg leading-snug md:space-y-[3.4vw] md:text-[clamp(1.05rem,1.4vw,1.7rem)]">
+      <div>
+        <h4 class="reveal font-tall text-[2.3rem] leading-none md:text-[3vw]">Ingénieur full stack IA</h4>
+        <ul class="mt-4 space-y-3 md:mt-[1.4vw]">
+          <li class="reveal">Je mène des projets de bout en bout pour la finance, l'IT, l'événementiel et l'élevage connecté.</li>
+          <li class="reveal">J'ai créé le socle commun à partir duquel l'équipe construit ses applications.</li>
+          <li class="reveal">J'ai mis en place, avec un tech lead senior, l'infrastructure Azure et la chaîne de livraison automatisée.</li>
+          <li class="reveal">J'ai contribué à faire adopter les agents IA et à définir les méthodes de l'équipe.</li>
+          <li class="reveal">J'ai développé des applications Power Platform et installé la gouvernance de la plateforme.</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="reveal font-tall text-[2.3rem] leading-none md:text-[3vw]">Formateur et référent en agentic engineering</h4>
+        <p class="reveal mt-4 md:mt-[1.4vw]">J'ai déjà animé plusieurs formations en entreprise auprès de collaborateurs de l'IT. J'en ai conçu les supports et les formats, de la prise en main en une heure à la journée complète. Les participants apprennent à cadrer un besoin, à rédiger une spécification, à bien formuler leurs demandes, à organiser le travail des agents et à vérifier le résultat.</p>
+        <p class="reveal mt-4">Je co-anime aussi régulièrement des démonstrations et des sessions d'échange avec les équipes IT du groupe dans le monde, y compris en anglais. Au quotidien, j'accompagne des collègues, des alternants et un consultant jusqu'à ce qu'ils soient autonomes.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="xp">
+    <div class="xp-n">
+      <h3 class="disp text-[3.4rem] md:text-[4.8vw]">Codyz AI</h3>
+      <p class="mt-3 text-lg font-semibold md:text-[1.35vw]">Depuis janvier 2024</p>
+    </div>
+    <div class="xp-t text-lg leading-snug md:text-[clamp(1.05rem,1.4vw,1.7rem)]">
+      <h4 class="reveal font-tall text-[2.3rem] leading-none md:text-[3vw]">Fondateur et développeur</h4>
+      <p class="reveal mt-4 md:mt-[1.4vw]">J'ai imaginé, développé et commercialisé seul ce SaaS, du produit à l'architecture, du design aux paiements, jusqu'à la relation avec les premiers abonnés.</p>
+      <p class="mt-5"><a class="lnk" href="https://codyzai.com/" target="_blank" rel="noopener">codyzai.com</a></p>
+    </div>
+  </div>
+
+  <div class="xp !pb-0">
+    <div class="xp-n">
+      <h3 class="disp text-[3.4rem] md:text-[4.8vw]">Codyz Agency</h3>
+      <p class="mt-3 text-lg font-semibold md:text-[1.35vw]">Depuis 2026</p>
+    </div>
+    <div class="xp-t text-lg leading-snug md:text-[clamp(1.05rem,1.4vw,1.7rem)]">
+      <h4 class="reveal font-tall text-[2.3rem] leading-none md:text-[3vw]">Fondateur</h4>
+      <p class="reveal mt-4 md:mt-[1.4vw]">Je propose la conception d'applications sur mesure avec les méthodes que j'utilise au quotidien. L'agence est née dans le cadre de mon parcours étudiant-entrepreneur, avec l'accompagnement d'Unitec.</p>
+      <p class="mt-5"><a class="lnk" href="https://codyzai.com/agency" target="_blank" rel="noopener">codyzai.com/agency</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="parcours" class="trk-wrap relative bg-bordeaux text-ciel">
+  <style>
+  .trk-pin{position:relative;overflow:clip;background:#4B0A1F;transition:background-color .8s var(--e)}
+  .trk-cv,.prog{display:none}
+  .trk{position:relative;display:grid}
+  .yr{display:grid;gap:1.1rem;padding:3.2rem 1.25rem;border-top:1px solid rgba(198,216,243,.25)}
+  .yr.head{border-top:0;padding-top:5.5rem}
+  .yr h2{font-size:24vw;line-height:.86}
+  .yr h3{font-size:3.1rem;line-height:.94}
+  .yr p{max-width:46rem;font-size:1.0625rem;line-height:1.36}
+  .yr.next h3{font-size:24vw;line-height:.86}
+  .yr.next p{font-size:1.4rem;font-weight:600;line-height:1.2;letter-spacing:-.01em}
+  .yr-n{display:block;width:max-content;font-family:"Special Gothic Condensed One","Arial Narrow",sans-serif;font-size:50vw;line-height:.84;letter-spacing:-.02em;white-space:nowrap;color:transparent;background:conic-gradient(#FFFFFF 25%,#C6D8F3 0 50%,#8FB2EA 0 75%,#C6D8F3 0) 0 0/.16em .16em;-webkit-background-clip:text;background-clip:text}
+  @media (min-width:768px){
+    .yr{grid-template-columns:minmax(0,7fr) minmax(0,5fr);grid-template-rows:1fr auto;grid-template-areas:"n t" "n p";gap:1vw 2.4vw;padding:3vw 2vw}
+    .yr:nth-child(odd){grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"t n" "p n"}
+    .yr.head,.yr.next{display:block}
+    .yr.head{padding-top:7vw}
+    .yr h2{font-size:15vw;line-height:.9}
+    .yr h3{grid-area:t;align-self:end;font-size:3.4vw;line-height:.98}
+    .yr p{grid-area:p;font-size:clamp(1.05rem,1.4vw,1.7rem)}
+    .yr-n{grid-area:n;font-family:"Special Gothic Expanded One","Arial Black",sans-serif;font-size:16.5vw;letter-spacing:-.05em}
+    .yr.next h3{font-size:12vw;line-height:.95}
+    .yr.next p{margin-top:1.5vw;font-size:2.1vw}
+  }
+  @media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+    .trk-wrap:not(.live) .yr>*{animation:yrIn cubic-bezier(.16,1,.3,1) both;animation-timeline:view();animation-range:entry 0% entry 90%}
+  }}
+  @media (min-height:560px){
+    .trk-wrap.live{height:640svh;view-timeline-name:--pin}
+    .live .trk-pin{position:sticky;top:0;height:100svh}
+    .live.end .trk-pin{background:#E8401F}
+    .live .trk-cv{display:block;position:absolute;inset:0;width:100%;height:100%}
+    .live .trk{position:absolute;inset:0;pointer-events:none}
+    .live .yr{position:absolute;left:0;right:0;bottom:0;display:block;padding:0 1.25rem 2.4rem;border:0;background:none}
+    .live .yr p{margin-top:.7rem}
+    .live .yr.next p{font-size:1.25rem}
+    .live .yr-n{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);font-size:1rem}
+    .live .yr>h2,.live .yr>h3,.live .yr>p{opacity:0;transform:translateY(3.5rem);transition:opacity .28s ease,transform .5s var(--e)}
+    .live .yr.past>h2,.live .yr.past>h3,.live .yr.past>p{transform:translateY(-2.5rem)}
+    .live .yr.on>h2,.live .yr.on>h3,.live .yr.on>p{opacity:1;transform:none;transition:opacity .8s var(--e) .16s,transform 1.1s var(--e) .16s}
+    .live .yr.on>p{transition-delay:.28s}
+    .live .prog{position:absolute;left:0;right:0;bottom:0;height:.7rem;background:#FF4D2E;transform-origin:left;transition:background-color .6s var(--e)}
+    .live.end .prog{background:#1D040C}
+    @supports (animation-timeline:view()){.live .prog{display:block;animation:prog linear both;animation-timeline:--pin;animation-range:contain 0% contain 100%}}
+  }
+  @media (min-height:560px) and (min-width:768px){
+    .live .yr{padding:0 2vw 2.8rem}
+    .live .yr h2{font-size:min(15vw,34svh)}
+    .live .yr h3{font-size:6vw}
+    .live .yr.next h3{font-size:12vw}
+    .live .yr.next p{font-size:1.6rem}
+  }
+  @media (min-height:560px) and (min-width:1024px){
+    .live .yr:not(.head){display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);grid-template-rows:auto;grid-template-areas:"t p";align-items:end;gap:0 2.4vw}
+    .live .yr p{margin-top:0;font-size:clamp(1rem,min(1.4vw,2.7svh),1.7rem)}
+    .live .yr h3{font-size:min(5.2vw,11svh)}
+    .live .yr h3.long{font-size:min(3.5vw,7.6svh)}
+    .live .yr.next h3{font-size:min(10vw,21svh);line-height:.86}
+    .live .yr.next p{font-size:min(1.85vw,3.6svh)}
+  }
+  @keyframes yrIn{from{opacity:0;transform:translateY(3rem)}to{opacity:1;transform:none}}
+  @keyframes prog{from{transform:scaleX(0)}to{transform:none}}
+  </style>
+  <div class="trk-pin">
+    <canvas class="trk-cv" aria-hidden="true"></canvas>
+    <div class="trk">
+      <div class="yr head">
+        <h2 class="disp text-white">Mon<br>parcours</h2>
+      </div>
+      <article class="yr">
+        <span class="yr-n">2023</span>
+        <h3 class="disp text-white">Le déclic</h3>
+        <p>L'arrivée de l'IA générative a changé ma trajectoire. J'ai compris qu'elle me permettait de créer des logiciels, et j'ai appris en construisant, un projet après l'autre, en cherchant toujours à comprendre ce qui se passait derrière le code. La même année, je me suis lancé dans l'entrepreneuriat.</p>
+      </article>
+      <article class="yr">
+        <span class="yr-n">2024</span>
+        <h3 class="disp text-white">Un premier SaaS</h3>
+        <p>J'ai travaillé à plein temps sur Codyz AI. Pendant plus d'un an, j'ai tout conçu seul, de l'interface au paiement en ligne, en passant par l'architecture, l'hébergement et le référencement. Le produit est sorti en avril 2025 et a trouvé ses premiers clients payants.</p>
+      </article>
+      <article class="yr">
+        <span class="yr-n">2025</span>
+        <h3 class="disp text-white">L'entreprise</h3>
+        <p>Ce produit m'a ouvert les portes de l'EFREI, où j'ai été admis directement en Master 1 sur dossier. Au même moment, j'ai rejoint Ceva Santé Animale pour étudier et faire évoluer ses applications internes.</p>
+      </article>
+      <article class="yr">
+        <span class="yr-n">2026</span>
+        <h3 class="disp long text-white">L'agentic engineering à grande échelle</h3>
+        <p>J'ai contribué à faire adopter le développement avec des agents IA au sein de l'IT. J'ai conçu le socle commun sur lequel reposent aujourd'hui cinq applications, ouvert plusieurs d'entre elles aux agents IA et formé des collaborateurs. La même année, j'ai lancé Codyz Agency.</p>
+      </article>
+      <article class="yr next bg-vermillon text-nuit">
+        <h3 class="disp">La suite</h3>
+        <p>Je veux concevoir des produits toujours plus ambitieux, prendre davantage de responsabilités sur l'architecture et aider les entreprises à faire de l'agentic engineering une pratique solide et durable.</p>
+      </article>
+    </div>
+    <div class="prog" aria-hidden="true"></div>
+  </div>
+  <script>
+  (() => {
+    const root = document.currentScript.parentElement, pin = root.querySelector('.trk-pin'), cv = root.querySelector('.trk-cv'), panels = [...root.querySelectorAll('.yr')];
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let done = false;
+    const init = () => {
+      if (done || !window.THREE) return;
+      done = true;
+      let gl;
+      try { gl = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true }); } catch (e) { return; }
+      root.classList.add('live');
+      const small = innerWidth < 768;
+      gl.setPixelRatio(Math.min(devicePixelRatio || 1, 1.75));
+      gl.shadowMap.enabled = true; gl.shadowMap.type = THREE.PCFSoftShadowMap;
+
+      const N = 414, MAXW = 1100, PI = Math.PI, TAU = PI * 2, D = 5 / Math.tan(PI / 12);
+      const unit = v => v < 0 ? 0 : v > 1 ? 1 : v, mix = (a, b, t) => a + (b - a) * t, smooth = (a, b, v) => { v = unit((v - a) / (b - a)); return v * v * (3 - 2 * v); };
+      const rgb = h => { const c = new THREE.Color(h); return [c.r, c.g, c.b]; };
+      const K = { w: rgb('#FFFFFF'), c: rgb('#C6D8F3'), a: rgb('#8FB2EA'), v: rgb('#FF4D2E'), o: rgb('#FF7A5C'), l: rgb('#8A1A3D'), b: rgb('#4B0A1F'), n: rgb('#1D040C') };
+      const wallTones = [rgb('#4B0A1F'), rgb('#420819'), rgb('#560D25'), rgb('#4B0A1F')], hotTones = [rgb('#FF4D2E'), rgb('#FA472A'), rgb('#FF5638'), rgb('#FF4D2E')];
+      const light = [K.w, K.c, K.c, K.a, K.c, K.w];
+      let seed = 48271; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+      const rd = Array.from({ length: N }, () => [rnd(), rnd(), rnd(), rnd(), rnd() - .5, rnd() - .5]);
+
+      const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(30, 1, .5, 60);
+      scene.add(new THREE.HemisphereLight(0xffffff, 0xc9d6f0, 1.9));
+      const sun = new THREE.DirectionalLight(0xffffff, 2.2); sun.position.set(-6, 9, 14); sun.castShadow = true;
+      sun.shadow.mapSize.set(small ? 1024 : 2048, small ? 1024 : 2048); sun.shadow.bias = -.0006; sun.shadow.normalBias = .02; sun.shadow.radius = 4;
+      scene.add(sun, sun.target);
+
+      const b = .05, h = .5 - b, sh = new THREE.Shape();
+      sh.moveTo(-h, -h); sh.lineTo(h, -h); sh.lineTo(h, h); sh.lineTo(-h, h); sh.closePath();
+      const geo = new THREE.ExtrudeGeometry(sh, { depth: 1 - 2 * b, bevelEnabled: true, bevelThickness: b, bevelSize: b, bevelSegments: 2, steps: 1 }); geo.center();
+      const make = (g, n, rough) => {
+        const m = new THREE.InstancedMesh(g, new THREE.MeshStandardMaterial({ roughness: rough, metalness: 0 }), n);
+        m.instanceColor = new THREE.InstancedBufferAttribute(new Float32Array(n * 3), 3);
+        m.frustumCulled = false; m.receiveShadow = true; scene.add(m); return m;
+      };
+      const cubes = make(geo, N, .5), wall = make(new THREE.BoxGeometry(1, 1, 1), MAXW, .8);
+      cubes.castShadow = true;
+
+      /* Coque d'un cube de 9 x 9 x 9 : 386 blocs, les autres gravitent autour */
+      const shell = [];
+      for (let x = -4; x < 5; x++) for (let y = -4; y < 5; y++) for (let z = -4; z < 5; z++) if (Math.max(Math.abs(x), Math.abs(y), Math.abs(z)) === 4) shell.push([x, y, z]);
+      const FONT = { 0: [7, 5, 5, 5, 7], 2: [7, 1, 7, 4, 7], 3: [7, 1, 7, 1, 7], 4: [5, 5, 7, 1, 1], 5: [7, 4, 7, 1, 7], 6: [7, 4, 7, 5, 7] };
+
+      let W = 0, H = 0, vw = 10, u = .3, cp = .3, cx = 0, cy = 0, T = [], tiles = [], q = 1;
+      const fill = list => {
+        for (let i = list.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [list[i], list[j]] = [list[j], list[i]]; }
+        return Array.from({ length: N }, (_, i) => { const c = list[i % list.length]; return { x: c.x, y: c.y, c: c.c, k: i < list.length ? c.k : 0, d: .65 * unit(c.x / vw + .5) + .35 * rd[i][3] }; });
+      };
+      const size = () => {
+        const w = cv.clientWidth, hh = cv.clientHeight;
+        if (!w || !hh) { W = 0; return; }
+        W = w; H = hh; gl.setSize(W, H, false);
+        cam.aspect = W / H; cam.updateProjectionMatrix();
+        const k = 10 / H; vw = W * k; seed = 9176;
+        const ph = Math.max(...panels.slice(1).map(p => p.offsetHeight)), top = 82;
+        const aw = vw * .955, ah = Math.max(1.6, (H - ph - top - H * .035) * k), mid = 5 - top * k - ah / 2;
+        const u1 = Math.min(aw / 42, ah / 15), u2 = Math.min(aw / 20, ah / 32), two = u2 > u1 * 1.2;
+        u = two ? u2 : u1;
+        const cols = two ? 20 : 42, rows = two ? 32 : 15;
+        T = [null, null];
+        ['2023', '2024', '2025', '2026'].forEach(year => {
+          const list = [];
+          [...year].forEach((n, g) => {
+            const ox = (two ? g % 2 : g) * 11, oy = two ? (g >> 1) * 17 : 0;
+            FONT[n].forEach((bits, r) => { for (let c = 0; c < 3; c++) if (bits & (4 >> c)) for (let i = 0; i < 9; i++) {
+              const X = ox + c * 3 + i % 3, Y = oy + r * 3 + (i / 3 | 0);
+              list.push({ x: (X - (cols - 1) / 2) * u, y: mid - (Y - (rows - 1) / 2) * u, k: u * .94, c: g === 3 ? (rnd() < .14 ? K.o : K.v) : light[Math.floor(rnd() * 6)] });
+            } });
+          });
+          T.push(fill(list));
+        });
+        const flat = aw / ah > 1.6, C = flat ? 46 : 28, R = flat ? 16 : 28, s = Math.min(aw / C, ah / R), stair = [];
+        for (let c = 0; c < C; c++) {
+          const n = 1 + Math.round((c >> 1) / ((C >> 1) - 1) * (R - 1));
+          for (let r = 0; r < n; r++) stair.push({ x: (c - (C - 1) / 2) * s, y: mid + (r + .5 - R / 2) * s, k: s * .94, c: r === n - 1 ? K.w : [K.b, K.n, K.b, K.l][Math.floor(rnd() * 4)] });
+        }
+        T.push(fill(stair.slice(-N)));
+
+        const wide = W > H, side = Math.min(3.4, vw * (wide ? .26 : .46));
+        cp = side / 9; cx = wide ? vw * .22 : 0; cy = wide ? 1.75 : 1.3;
+
+        q = Math.max(vw, 10) / 22;
+        const wc = Math.ceil(vw * 1.24 / q) + 1, wr = Math.ceil(12.4 / q) + 1;
+        tiles = [];
+        for (let r = 0; r < wr; r++) for (let c = 0; c < wc && tiles.length < MAXW; c++) {
+          const x = (c - (wc - 1) / 2) * q, y = (r - (wr - 1) / 2) * q;
+          tiles.push({ x, y, n: Math.floor(rnd() * 4), d: unit((x / vw + .5) * .6 + (y / 10 + .5) * .4) });
+        }
+        wall.count = tiles.length;
+        Object.assign(sun.shadow.camera, { left: -vw / 2 - 2, right: vw / 2 + 2, top: 8, bottom: -8, near: 1, far: 34 });
+        sun.shadow.camera.updateProjectionMatrix();
+      };
+
+      const ct = Math.cos(.5), st = Math.sin(.5);
+      const put = (o, x, y, z, s, rx, ry, rz, c) => { o[0] = x; o[1] = y; o[2] = z; o[3] = s; o[4] = rx; o[5] = ry; o[6] = rz; o[7] = c[0]; o[8] = c[1]; o[9] = c[2]; };
+      const pose = (s, i, t, o) => {
+        const d = rd[i];
+        if (s === 0) return put(o, (d[0] - .5) * vw * 1.3, (d[1] - .5) * 13, .5 + d[2] * 5, cp * .8, d[4] * 6 + t * .4, d[5] * 6 + t * .3, 0, light[i % 6]);
+        if (s === 1) {
+          let x, y, z, a;
+          if (i < shell.length) {
+            const g = shell[i], X = g[0] * cp, Z = g[2] * cp;
+            a = t * .28 + Math.sin(t * .7 + g[1] * .3) * .5;
+            x = X * Math.cos(a) + Z * Math.sin(a); z = -X * Math.sin(a) + Z * Math.cos(a); y = g[1] * cp;
+          } else {
+            const j = i - shell.length; a = t * .45 + j / 28 * TAU;
+            x = Math.cos(a) * cp * 8.2; z = -Math.sin(a) * cp * 8.2; y = Math.sin(a * 3 + t) * cp * .6;
+          }
+          return put(o, cx + x, cy + y * ct - z * st, cp * 4.6 + y * st + z * ct, cp * .93, .5, a, 0, i < shell.length ? (d[3] < .07 ? K.v : light[i % 6]) : K.v);
+        }
+        const c = T[s][i];
+        put(o, c.x, c.y, c.k * .55 + Math.max(0, Math.sin(t * 1.1 + c.x * .8 + c.y * .6)) * c.k * .55, c.k, 0, 0, 0, c.c);
+      };
+
+      let state = -1;
+      const goal = () => {
+        const r = root.getBoundingClientRect(), hh = H || innerHeight;
+        if (r.top > 0) return unit((1 - r.top / hh) * 1.1);
+        return 1 + unit((unit(-r.top / Math.max(1, r.height - hh)) * 6 - .4) / 5.1) * 5;
+      };
+      const sync = () => {
+        const n = Math.max(0, Math.round(goal()) - 1);
+        if (n === state) return;
+        state = n;
+        panels.forEach((p, i) => { p.classList.toggle('on', i === n); p.classList.toggle('past', i < n); });
+        root.classList.toggle('end', n === 5);
+      };
+
+      const A = new Float32Array(10), Q = new Float32Array(10), O = new Float32Array(10), dm = new THREE.Object3D();
+      let on = false, last = 0, cur = 0, mx = 99, my = 99, ax = 0, ay = 0, tx = 0, ty = 0, power = 0, over = 0, hitX = 0, hitY = 0, hitT = -9, clock = 0;
+      const ring = (x, y) => { const age = clock - hitT; if (age > 3) return 0; const d = Math.hypot(x - hitX, y - hitY) - age * 8; return Math.exp(-d * d * 1.4) * Math.exp(-age * 1.3); };
+      const near = (x, y, r) => { const d = Math.hypot(x - mx, y - my) / r; return d < 1 ? (1 - d * d) * (1 - d * d) * power : 0; };
+
+      const frame = ms => {
+        if (!on) return;
+        requestAnimationFrame(frame);
+        if (!W) return;
+        const dt = Math.min(.05, (ms - last) / 1000 || .016); last = ms; clock = ms / 1000;
+        const t = clock;
+        cur += (goal() - cur) * (1 - Math.exp(-dt * 7));
+        power += (over - power) * (1 - Math.exp(-dt * 6));
+        const k = Math.min(5, Math.floor(cur)), m = smooth(.12, .88, cur - k), stir = Math.sin(m * PI);
+
+        for (let i = 0; i < N; i++) {
+          const d = rd[i], del = k > 0 ? T[k + 1][i].d : d[3], e = smooth(0, 1, m * 1.7 - del * .7);
+          if (e < 1) pose(k, i, t, A);
+          if (e > 0) pose(k + 1, i, t, Q);
+          for (let j = 0; j < 10; j++) O[j] = e <= 0 ? A[j] : e >= 1 ? Q[j] : A[j] + (Q[j] - A[j]) * e;
+          const w = Math.sin(e * PI), f = k > 0 ? near(O[0], O[1], 1.7) : 0, g = ring(O[0], O[1]);
+          dm.position.set(O[0] + w * d[4] * vw * .16, O[1] + w * d[5] * 3.4, O[2] + w * (.8 + d[2] * 3) + f * .9 + g * 1.1);
+          dm.rotation.set(O[4] + w * d[5] * 5 + f * d[4] * 2.4 + g * d[5] * 2, O[5] + w * d[4] * 5 + f * d[5] * 2.4 + g * d[4] * 2, O[6]);
+          dm.scale.setScalar(Math.max(.0001, O[3] * (1 + w * .15)));
+          dm.updateMatrix(); cubes.setMatrixAt(i, dm.matrix); cubes.instanceColor.setXYZ(i, O[7], O[8], O[9]);
+        }
+        cubes.instanceMatrix.needsUpdate = cubes.instanceColor.needsUpdate = true;
+
+        const m6 = smooth(.12, .88, cur - 5), amp = .09 + stir * .16;
+        for (let i = 0; i < tiles.length; i++) {
+          const c = tiles[i], e = smooth(0, 1, m6 * 1.7 - c.d * .7), w = Math.sin(e * PI), f = near(c.x, c.y, 2.4), g = ring(c.x, c.y);
+          const z = -1 + (Math.sin(t * .8 + c.x * .7 + c.y * .4) + Math.sin(t * .55 - c.y * .9 + c.n)) * amp * .5 + f * .4 + g * .6;
+          dm.position.set(c.x, c.y, Math.min(-.27, z) + w * .4);
+          dm.rotation.set(e * PI, 0, 0); dm.scale.set(q * .988, q * .988, .5);
+          dm.updateMatrix(); wall.setMatrixAt(i, dm.matrix);
+          const a = e > .5 ? hotTones[c.n] : wallTones[c.n], v = e > .5 ? K.o : K.l, l = Math.min(1, f * .75 + g);
+          wall.instanceColor.setXYZ(i, mix(a[0], v[0], l), mix(a[1], v[1], l), mix(a[2], v[2], l));
+        }
+        wall.instanceMatrix.needsUpdate = wall.instanceColor.needsUpdate = true;
+
+        ax += (tx - ax) * .05; ay += (ty - ay) * .05;
+        cam.position.set(ax * 2.2, -ay * 1.6, D); cam.lookAt(0, 0, 0);
+        gl.render(scene, cam);
+      };
+
+      const at = e => { const r = pin.getBoundingClientRect(); return [(e.clientX - r.left) / r.width - .5, (e.clientY - r.top) / r.height - .5]; };
+      pin.addEventListener('pointermove', e => { if (e.pointerType === 'touch') return; [tx, ty] = at(e); mx = tx * vw; my = -ty * 10; over = 1; }, { passive: true });
+      pin.addEventListener('pointerleave', () => { over = tx = ty = 0; });
+      pin.addEventListener('click', e => { const [x, y] = at(e); hitX = x * vw; hitY = -y * 10; hitT = clock; });
+
+      size(); sync();
+      addEventListener('scroll', sync, { passive: true }); addEventListener('resize', sync);
+      new ResizeObserver(size).observe(pin);
+      if (document.fonts) document.fonts.ready.then(size);
+      new IntersectionObserver(([e]) => { const was = on; on = e.isIntersecting; if (on && !was) requestAnimationFrame(frame); }, { rootMargin: '10%' }).observe(pin);
+    };
+    init(); addEventListener('DOMContentLoaded', init); addEventListener('load', init);
+  })();
+  </script>
+</section>
+
+<section id="points-forts" class="relative overflow-clip bg-brume text-bordeaux">
+  <style>
+  .wall{display:grid}
+  .pf{display:flex;flex-direction:column;justify-content:space-between;gap:2.2rem;min-height:14rem;padding:1.4rem 1.25rem}
+  .pf h3{font-family:"Special Gothic Condensed One","Arial Narrow",sans-serif;font-size:clamp(2.5rem,3.3vw,4.4rem);line-height:.92}
+  .pf p{font-size:clamp(1.05rem,1.25vw,1.5rem);line-height:1.35}
+  @media (min-width:640px){.wall{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (min-width:1024px){.wall{grid-template-columns:repeat(4,minmax(0,1fr))}.pf{min-height:25vw;padding:1.8vw 2vw}}
+  .qr{display:flex;flex-wrap:wrap;column-gap:.7em;font-family:"Special Gothic Condensed One","Arial Narrow",sans-serif;font-size:clamp(3rem,7vw,8rem);line-height:1.04;white-space:nowrap;padding:0 1.25rem}
+  .qr li:nth-child(even){color:#FF4D2E}
+  @media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+    .pf{animation:pf cubic-bezier(.16,1,.3,1) both;animation-timeline:view();animation-range:entry 0% cover 36%}
+    .qr{flex-wrap:nowrap;width:max-content;animation:qa linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
+    .qr.alt{animation-direction:reverse}
+  }}
+  @keyframes pf{from{transform:translate(var(--x),var(--y)) rotate(var(--r))}to{transform:none}}
+  @keyframes qa{from{transform:translateX(3vw)}to{transform:translateX(calc(97vw - 100%))}}
+  </style>
+  <div class="wall">
+    <div class="pf bg-nuit text-ciel" style="--x:-14vw;--y:8vw;--r:-9deg"><h2 class="disp text-[5.4rem] !leading-[.86] md:text-[5vw] md:!leading-[.95]">Points forts</h2></div>
+    <div class="pf bg-ciel" style="--x:5vw;--y:16vw;--r:7deg"><h3>Une vision complète</h3><p>Je peux passer d'un atelier métier à une question d'architecture, d'interface ou d'infrastructure, et garder la cohérence de l'ensemble.</p></div>
+    <div class="pf bg-white" style="--x:-6vw;--y:11vw;--r:-6deg"><h3>Le sens du produit</h3><p>Je me mets à la place des utilisateurs et je soigne les détails qui rendent une application agréable au quotidien.</p></div>
+    <div class="pf bg-vermillon text-nuit" style="--x:13vw;--y:19vw;--r:11deg"><h3>La rapidité avec méthode</h3><p>Les agents IA me font gagner du temps, que je réinvestis dans la conception, les tests et la qualité.</p></div>
+    <div class="pf bg-azur text-nuit" style="--x:-11vw;--y:13vw;--r:8deg"><h3>L'autonomie</h3><p>J'ai lancé un SaaS seul et mené des applications d'entreprise du premier atelier à la production.</p></div>
+    <div class="pf bg-lie text-brume" style="--x:7vw;--y:9vw;--r:-8deg"><h3>La transmission</h3><p>Je forme, j'accompagne et je rends mes interlocuteurs autonomes, qu'ils soient développeurs ou non.</p></div>
+    <div class="pf bg-ciel" style="--x:-4vw;--y:17vw;--r:5deg"><h3>La persévérance</h3><p>J'ai consacré plus d'un an à plein temps à mon premier produit, jusqu'à sa commercialisation.</p></div>
+    <div class="pf bg-white sm:col-span-1" style="--x:12vw;--y:12vw;--r:-10deg"><h3>La curiosité</h3><p>Je suis l'évolution de l'IA depuis ses débuts et je teste en continu de nouveaux modèles, outils et méthodes.</p></div>
+  </div>
+  <div class="py-14 md:py-[4.5vw]">
+    <h3 class="mb-3 px-5 text-xl font-semibold md:px-[2vw]">Mes qualités</h3>
+    <ul class="qr"><li>Rigueur technique</li><li>Esprit analytique</li><li>Résolution de problèmes</li><li>Autonomie</li><li>Organisation</li></ul>
+    <ul class="qr alt"><li>Motivation</li><li>Persévérance</li><li>Veille technologique</li><li>Pédagogie</li><li>Polyvalence</li></ul>
+    <ul class="qr"><li>Capacité d'adaptation</li><li>Esprit critique</li><li>Sens du détail</li><li>Force de proposition</li><li>Travail en équipe</li><li>Sens des responsabilités</li></ul>
+  </div>
+</section>
+
+<section id="apports" class="relative bg-nuit">
+  <style>
+  @media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+    .hf{animation:hfA cubic-bezier(.16,1,.3,1) both;animation-timeline:view();animation-range:entry 0% cover 34%}
+    .hf.b{animation-name:hfB}
+  }}
+  @keyframes hfA{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+  @keyframes hfB{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}
+  .of{position:relative;isolation:isolate;transition:transform .5s var(--e)}
+  .of:hover{transform:translateX(.6rem)}
+  </style>
+  <h2 class="disp relative z-10 px-5 pb-8 pt-16 text-[17vw] text-white md:pointer-events-none md:absolute md:left-0 md:top-[4vw] md:p-0 md:px-[2vw] md:text-[5.6vw]">Ce que je peux apporter</h2>
+  <div class="grid md:grid-cols-2">
+    <div class="hf flex flex-col justify-between gap-10 bg-lie px-5 py-10 text-brume md:min-h-[56vw] md:px-[2vw] md:pb-[2.4vw] md:pt-[17vw] lg:min-h-[48vw]">
+      <div>
+        <h3 class="font-tall text-[2.9rem] leading-[.95] text-white md:text-[3.8vw]">À une entreprise qui recrute</h3>
+        <p class="mt-5 max-w-[36rem] text-2xl font-semibold leading-tight tracking-[-.01em] md:text-[1.9vw]">Un ingénieur full stack IA capable de porter un projet de bout en bout, de structurer les pratiques d'une équipe et de l'aider à travailler avec l'IA.</p>
+      </div>
+      <div class="flex flex-wrap gap-3">
+        <a class="btn bg-ciel text-nuit" href="mailto:Louis.scarfonepro@gmail.com?subject=Proposition%20de%20CDI">Proposer un CDI</a>
+        <a class="btn bg-nuit text-brume" style="--h:#EEF3FC" href="https://www.linkedin.com/in/louis-scarfone-a3b636263/" target="_blank" rel="noopener">Voir le profil LinkedIn</a>
+      </div>
+    </div>
+    <div class="hf b flex flex-col justify-between gap-10 bg-vermillon px-5 py-10 text-nuit md:px-[2vw] md:pb-[2.4vw] md:pt-[17vw]">
+      <div>
+        <h3 class="font-tall text-[2.9rem] leading-[.95] md:text-[3.8vw]">À un client</h3>
+        <ul class="mt-4 text-xl font-semibold leading-tight md:text-[clamp(1.05rem,1.5vw,1.8rem)]">
+          <li class="of border-t border-nuit/35 py-3 md:py-[.85vw]">Création d'applications métier et de SaaS sur mesure</li>
+          <li class="of border-t border-nuit/35 py-3 md:py-[.85vw]">Remplacement de fichiers Excel ou d'outils low-code devenus trop limités</li>
+          <li class="of border-t border-nuit/35 py-3 md:py-[.85vw]">Reprise d'un prototype pour en faire une application prête pour la production</li>
+          <li class="of border-t border-nuit/35 py-3 md:py-[.85vw]">Intégration d'agents IA dans des outils existants</li>
+          <li class="of border-t border-nuit/35 py-3 md:py-[.85vw]">Formation des équipes au développement avec des agents IA</li>
+        </ul>
+      </div>
+      <div class="flex flex-wrap gap-3">
+        <a class="btn bg-nuit text-brume" style="--h:#EEF3FC" href="https://codyzai.com/agency" target="_blank" rel="noopener">Découvrir Codyz Agency</a>
+        <a class="btn bg-white text-nuit" style="--h:#1D040C;--hc:#EEF3FC" href="mailto:Louis.scarfonepro@gmail.com?subject=Projet%20ou%20mission%20freelance">Parler d'un projet</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="formation" class="relative bg-ciel text-bordeaux">
+  <style>
+  .lg-r{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+  .lg-r i{aspect-ratio:1;background:rgba(75,10,31,.16)}
+  .lg-r i.on{background:#4B0A1F}
+  .ci{position:relative;overflow:clip;background:#C6D8F3;isolation:isolate}
+  .ci img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1);mix-blend-mode:multiply;transition:filter .8s var(--e),scale .9s var(--e)}
+  .ci:hover img{filter:grayscale(0) contrast(1);scale:1.06}
+  .ci figcaption{position:absolute;left:0;bottom:0;z-index:1;padding:.55rem .8rem .5rem;background:#4B0A1F;color:#EEF3FC;font-family:"Special Gothic Condensed One","Arial Narrow",sans-serif;font-size:clamp(1.35rem,1.7vw,2.1rem);line-height:1;transition:transform .6s var(--e)}
+  .ci:hover figcaption{transform:translateX(.6rem)}
+  @media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+    .lg-r{view-timeline-name:--lg}
+    .lg-r i.on{animation:lgOn linear both;animation-timeline:--lg}
+    .lg-r i:nth-child(1),.lg-r i:nth-child(2){animation-range:cover 4% cover 14%}
+    .lg-r i:nth-child(3),.lg-r i:nth-child(4){animation-range:cover 9% cover 19%}
+    .lg-r i:nth-child(5),.lg-r i:nth-child(6){animation-range:cover 14% cover 24%}
+    .lg-r i:nth-child(7),.lg-r i:nth-child(8){animation-range:cover 19% cover 29%}
+    .lg-r i:nth-child(9),.lg-r i:nth-child(10){animation-range:cover 24% cover 34%}
+    .ci img{animation:ciP linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
+  }}
+  @keyframes lgOn{from{opacity:.1;transform:scale(.3) rotate(-90deg)}to{opacity:1;transform:none}}
+  @keyframes ciP{from{transform:scale(1.22) translateY(-7%)}to{transform:scale(1.22) translateY(7%)}}
+  </style>
+  <div class="grid gap-x-[4vw] gap-y-14 px-5 pt-20 md:grid-cols-12 md:px-[2vw] md:pt-[6vw]">
+    <div class="md:col-span-7">
+      <h2 class="reveal disp text-[21vw] md:text-[6.4vw]">Formation</h2>
+      <div class="mt-6 grid gap-6 border-t-[3px] border-bordeaux pt-5 md:mt-[2vw] md:grid-cols-[auto_minmax(0,1fr)] md:gap-[2.4vw] md:pt-[1.4vw]">
+        <p class="reveal w-fit self-start bg-bordeaux px-4 pb-3 pt-4 text-ciel md:px-[1.4vw] md:py-[1.3vw]"><span class="block font-wide text-[3.2rem] leading-[.9] tracking-[-.05em] text-white md:text-[4.6vw]">17,32</span><span class="mt-2 block leading-tight">sur 20 de moyenne générale<br>en Master 1</span></p>
+        <div class="text-lg leading-snug md:text-[clamp(1rem,1.25vw,1.5rem)]">
+          <h3 class="reveal font-tall text-[2.1rem] leading-[.98] md:text-[2.5vw]">Master «&nbsp;Dev Manager Full Stack&nbsp;», EFREI Bordeaux</h3>
+          <p class="reveal mt-2 font-semibold">2025 à 2027, en alternance</p>
+          <p class="reveal mt-3">Master 2 en cours, avec un programme consacré à la data, au machine learning, au DevOps, à l'algorithmie et aux spécifications techniques. Master 1 validé après une admission directe sur dossier.</p>
+          <h3 class="reveal mt-7 font-tall text-[2.1rem] leading-[.98] md:mt-[2vw] md:text-[2.5vw]">Parcours étudiant-entrepreneur, EFREI</h3>
+          <p class="reveal mt-3">Accompagnement mensuel par Unitec et atelier d'entrepreneuriat sur le campus de Paris.</p>
+        </div>
+      </div>
+    </div>
+    <div class="md:col-span-5">
+      <h2 class="reveal disp text-[21vw] md:text-[6.4vw]">Langues</h2>
+      <div class="mt-6 space-y-6 border-t-[3px] border-bordeaux pt-5 md:mt-[2vw] md:space-y-[1.7vw] md:pt-[1.4vw]">
+        <div>
+          <div class="mb-2 flex items-baseline justify-between"><h3 class="font-tall text-[2rem] leading-none md:text-[2.3vw]">Français</h3><span class="text-lg font-semibold">10/10</span></div>
+          <div class="lg-r" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+        </div>
+        <div>
+          <div class="mb-2 flex items-baseline justify-between gap-4"><h3 class="font-tall text-[2rem] leading-none md:text-[2.3vw]">Anglais</h3><span class="text-lg font-semibold">7/10</span></div>
+          <div class="lg-r" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+          <p class="mt-2 leading-snug">Pratiqué lors de présentations à des équipes internationales</p>
+        </div>
+        <div>
+          <div class="mb-2 flex items-baseline justify-between"><h3 class="font-tall text-[2rem] leading-none md:text-[2.3vw]">Espagnol</h3><span class="text-lg font-semibold">4/10</span></div>
+          <div class="lg-r" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="px-5 pb-20 pt-16 md:px-[2vw] md:pb-[6vw] md:pt-[6vw]">
+    <h2 class="reveal disp text-[14.5vw] md:text-[6.4vw]">Centres d'intérêt</h2>
+    <div class="mt-6 grid grid-cols-2 gap-2.5 md:mt-[2.4vw] md:grid-cols-6 md:gap-[.8vw]">
+      <figure class="ci aspect-[3/4] md:col-span-2 md:aspect-[4/3.6]"><img loading="lazy" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Lignes de code colorées sur un écran"><figcaption>IA et développement</figcaption></figure>
+      <figure class="ci aspect-[3/4] md:col-span-1 md:aspect-auto"><img loading="lazy" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Tours de bureaux vues depuis le sol"><figcaption>Business et entrepreneuriat</figcaption></figure>
+      <figure class="ci aspect-[3/4] md:col-span-3 md:aspect-auto"><img loading="lazy" src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&amp;fit=crop&amp;w=1300&amp;q=80" alt="Peloton de cyclistes en course sur route"><figcaption>Cyclisme</figcaption></figure>
+      <figure class="ci aspect-[3/4] md:col-span-2 md:aspect-auto"><img loading="lazy" src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Le Colisée à Rome"><figcaption>Histoire</figcaption></figure>
+      <figure class="ci aspect-[3/4] md:col-span-2 md:aspect-[4/3.4]"><img loading="lazy" src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Randonneurs sur un sentier de montagne"><figcaption>Randonnée</figcaption></figure>
+      <figure class="ci aspect-[3/4] md:col-span-2 md:aspect-auto"><img loading="lazy" src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Van sur une route au milieu d'un paysage désertique"><figcaption>Voyages</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer id="contact" class="relative overflow-clip bg-bordeaux text-ciel">
+  <style>
+  .ct{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:space-between;gap:1rem;transition:color .45s var(--e)}
+  .ct::before{content:"";position:absolute;inset:0;z-index:-1;background:#FF4D2E;transform:scaleX(0);transform-origin:left;transition:transform .7s var(--e)}
+  .ct span{transition:transform .6s var(--e)}
+  .ct:hover,.ct:focus-visible{color:#1D040C}
+  .ct:hover::before,.ct:focus-visible::before{transform:none}
+  .ct:hover span,.ct:focus-visible span{transform:translateX(1.2rem)}
+  .ct i{transition:transform .6s var(--e)}
+  .ct:hover i{transform:translateX(-1.2rem)}
+  .ct-pic img{transform:scale(1.12)}
+  @media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+    .ct-pic{animation:ctPic cubic-bezier(.16,1,.3,1) both;animation-timeline:view();animation-range:entry 0% cover 42%}
+    .ct-pic img{animation:ctImg linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
+  }}
+  @keyframes ctPic{from{clip-path:polygon(0 100%,25% 100%,25% 100%,50% 100%,50% 100%,75% 100%,75% 100%,100% 100%,100% 100%,0 100%)}50%{clip-path:polygon(0 60%,25% 60%,25% 20%,50% 20%,50% 45%,75% 45%,75% 5%,100% 5%,100% 100%,0 100%)}to{clip-path:polygon(0 0,25% 0,25% 0,50% 0,50% 0,75% 0,75% 0,100% 0,100% 100%,0 100%)}}
+  @keyframes ctImg{from{transform:scale(1.25) translateY(-5%)}to{transform:scale(1.05) translateY(2%)}}
+  </style>
+  <div class="grid gap-x-[3vw] gap-y-10 px-5 pt-20 md:grid-cols-12 md:px-[2vw] md:pt-[6vw]">
+    <div class="flex flex-col justify-between gap-10 md:col-span-8">
+      <div>
+        <h2 class="reveal disp text-[29vw] !leading-[.85] text-white md:text-[12vw]">Contact</h2>
+        <a href="mailto:Louis.scarfonepro@gmail.com" class="mt-6 block w-fit font-tall text-[8.2vw] leading-none transition-colors duration-500 hover:text-vermillon md:mt-[2.4vw] md:text-[4.9vw]">Louis.scarfonepro@gmail.com</a>
+        <button type="button" class="ct-copy btn mt-5 bg-ciel text-nuit">Copier l'adresse</button>
+      </div>
+      <div class="border-b border-ciel/35 font-tall text-[2.5rem] leading-none md:text-[3.4vw]">
+        <a class="ct border-t border-ciel/35 py-4 md:py-[1.1vw]" href="mailto:Louis.scarfonepro@gmail.com?subject=Proposition%20de%20CDI"><span>Un CDI</span><i class="fa-solid fa-envelope text-[.5em]" aria-hidden="true"></i></a>
+        <a class="ct border-t border-ciel/35 py-4 md:py-[1.1vw]" href="mailto:Louis.scarfonepro@gmail.com?subject=Mission%20freelance"><span>Une mission freelance</span><i class="fa-solid fa-envelope text-[.5em]" aria-hidden="true"></i></a>
+        <a class="ct border-t border-ciel/35 py-4 md:py-[1.1vw]" href="mailto:Louis.scarfonepro@gmail.com?subject=Projet%20pour%20Codyz%20Agency"><span>Un projet pour Codyz Agency</span><i class="fa-solid fa-envelope text-[.5em]" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <div class="ct-pic relative aspect-[4/5] overflow-clip bg-lie md:col-span-4 md:aspect-auto md:min-h-[44vw]">
+      <img src="https://d1olmvoet3matb.cloudfront.net/BFpf8KJm5T/images/71159df5e003cf24.jpeg" alt="Louis Scarfone" loading="lazy" class="absolute inset-0 h-full w-full object-cover object-[50%_20%]">
+    </div>
+  </div>
+  <div class="mt-12 flex flex-col gap-6 bg-nuit px-5 py-7 md:mt-[4vw] md:flex-row md:items-center md:justify-between md:px-[2vw]">
+    <ul class="flex flex-wrap gap-x-7 gap-y-4 text-lg">
+      <li><a class="lnk" href="https://www.linkedin.com/in/louis-scarfone-a3b636263/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin mr-2" aria-hidden="true"></i>LinkedIn</a></li>
+      <li><a class="lnk" href="https://github.com/RaptorZ99" target="_blank" rel="noopener"><i class="fa-brands fa-github mr-2" aria-hidden="true"></i>GitHub</a></li>
+      <li><a class="lnk" href="https://codyzai.com/" target="_blank" rel="noopener">Codyz AI</a></li>
+      <li><a class="lnk" href="https://codyzai.com/agency" target="_blank" rel="noopener">Codyz Agency</a></li>
+    </ul>
+    <p class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-ciel/80"><span>© 2026 Louis Scarfone</span><a class="transition-colors hover:text-white" href="https://codyzai.com/" target="_blank" rel="noopener">Généré avec Codyz AI</a></p>
+  </div>
+  <script>
+  (() => {
+    const b = document.currentScript.parentElement.querySelector('.ct-copy'), mail = 'Louis.scarfonepro@gmail.com', label = "Copier l'adresse";
+    let t = 0;
+    b.addEventListener('click', async () => {
+      let ok = true;
+      try { await navigator.clipboard.writeText(mail); } catch (e) { ok = false; }
+      if (!ok) { location.href = 'mailto:' + mail; return; }
+      b.textContent = 'Adresse copiée'; clearTimeout(t); t = setTimeout(() => b.textContent = label, 2200);
+    });
+  })();
+  </script>
+</footer>
+
+</body>
+</html>
