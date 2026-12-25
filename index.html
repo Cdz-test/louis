@@ -153,7 +153,8 @@ tailwind.config = {
     .hero-txt>:nth-child(2){animation-delay:.7s}
     @supports (animation-timeline:view()){
       @media (min-height:600px){
-        .hero{height:215svh;view-timeline-name:--hero}
+        /* La section suivante monte par-dessus la scène épinglée : les carrés bâtissent son fond juste devant elle */
+        .hero{height:250svh;margin-bottom:-100svh;view-timeline-name:--hero}
         .hero-stage{position:sticky;top:0}
         .hero-l1{animation:heroL linear both;animation-timeline:--hero;animation-range:contain 0% contain 90%}
         .hero-l2{animation:heroR linear both;animation-timeline:--hero;animation-range:contain 0% contain 90%}
@@ -228,7 +229,8 @@ tailwind.config = {
       seed = 48271; tiles = []; agents.forEach(a => a.q = []);
       for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
         const cell = (r * cols + c) % (gc * gr), z = Math.min(2, Math.max(0, Math.floor((c + Math.sin(r * 1.7) * .9) / cols * 3)));
-        const t = { c, r, hx: px + c * tw, hy: py + r * th, sx: rnd() * W, sy: rnd() * H, ss: .25 + rnd() * .5, sr: (rnd() - .5) * 3, tone: rnd(), d: rnd() * .35 + .65 * (1 - r / rows), fx: (cell % gc) * W / gc, fy: Math.floor(cell / gc) * H / gr, ox: 0, oy: 0, or: 0, vx: 0, vy: 0, vr: 0, free: 0, t0: 0, a: 0, q: 0 };
+        /* d : départ du carré, du bas de l'écran vers le haut, au rythme de la section qui monte */
+        const t = { c, r, hx: px + c * tw, hy: py + r * th, sx: rnd() * W, sy: rnd() * H, ss: .25 + rnd() * .5, sr: (rnd() - .5) * 3, tone: rnd(), d: rnd() * .05 + .66 * (1 - (Math.floor(cell / gc) + 1) / gr), fx: (cell % gc) * W / gc, fy: Math.floor(cell / gc) * H / gr, ox: 0, oy: 0, or: 0, vx: 0, vy: 0, vr: 0, free: 0, t0: 0, a: 0, q: 0 };
         agents[(r < rows / 2 ? 0 : 3) + z].q.push(t); tiles.push(t);
       }
       agents.forEach(a => {
@@ -261,7 +263,7 @@ tailwind.config = {
           if (now < t.free) { const k = Math.exp(-dt * 3.2); t.ox += t.vx * dt; t.oy += t.vy * dt; t.or += t.vr * dt; t.vx *= k; t.vy *= k; t.vr *= k; }
           else { const k = Math.exp(-dt * 8); t.ox *= k; t.oy *= k; t.or *= k; t.vx = t.vy = t.vr = 0; if (Math.abs(t.ox) + Math.abs(t.oy) < .4) t.ox = t.oy = t.or = t.free = 0; }
         }
-        t.a = clamp((now - t.t0) / .85); t.q = ease(clamp((p - .05) / .85 * 1.5 - t.d * .5));
+        t.a = clamp((now - t.t0) / .85); t.q = ease(clamp((p - .02 - t.d) / .24));
         if (t.a < 1 || t.free || t.q > 0) { moving.push(t); continue; }
         const v = clamp((now - t.t0 - .8) / .4) * glow;
         if (v < 1) { ctx.fillStyle = t.tone < .13 ? V : t.tone < .24 ? L : B; ctx.fillRect(t.hx, t.hy, tw + .6, th + .6); }
